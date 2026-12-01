@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 49dbcad17e968737f60a4599101171c67205c315
 workflow-type: tm+mt
 source-wordcount: '656'
 ht-degree: 4%
@@ -41,15 +41,13 @@ Marketo的自定义JavaScript跟踪代码（称为[!DNL Munchkin]）可跟踪访
 
 1. 在“我的Marketo”中，单击&#x200B;**[!UICONTROL Admin]**。
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-1.png)
-
 1. 单击 **[!UICONTROL Munchkin]**。
 
+   ![](assets/add-munchkin-tracking-code-to-your-website-1.png)
+
+1. 针对&#x200B;**[!UICONTROL Tracking Code Type]**&#x200B;的Select **[!UICONTROL Asynchronous]**。
+
    ![](assets/add-munchkin-tracking-code-to-your-website-2.png)
-
-1. 为&#x200B;**[!UICONTROL Tracking Code Type]**&#x200B;选择&#x200B;**[!UICONTROL Asynchronous]**。
-
-   ![](assets/add-munchkin-tracking-code-to-your-website-3.png)
 
    >[!NOTE]
    >
@@ -57,7 +55,7 @@ Marketo的自定义JavaScript跟踪代码（称为[!DNL Munchkin]）可跟踪访
 
 1. 复制JavaScript跟踪代码以添加到您的网站。
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-4.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-3.png)
 
    >[!CAUTION]
    >
@@ -69,8 +67,6 @@ Marketo的自定义JavaScript跟踪代码（称为[!DNL Munchkin]）可跟踪访
 
    为获得最佳结果，请使用异步[!DNL Munchkin]代码并将其置于页面的`<head>`元素中。 如果您使用的是简单代码（不推荐），则它位于`</body>`标记之前。
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-5.png)
-
    >[!TIP]
    >
    >对于访问量大的网站（即每月访问数十万次），建议您不要跟踪匿名人员。 [了解详情](https://experienceleague.adobe.com/zh-hans/docs/marketo-developer/marketo/javascriptapi/leadtracking/lead-tracking){target="_blank"}。
@@ -81,35 +77,27 @@ Marketo的自定义JavaScript跟踪代码（称为[!DNL Munchkin]）可跟踪访
 
 1. 在“我的Marketo”中，单击&#x200B;**[!UICONTROL Admin]**。
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-6.png)
-
 1. 单击 **[!UICONTROL Munchkin]**。
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-7.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-4.png)
 
-1. 为要跟踪的网页选择适当的工作区。
+1. 为要跟踪的网页Select相应的工作区。 对于 **[!UICONTROL Tracking Code Type]**，选择 **[!UICONTROL Asynchronous]**。
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-8.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-5.png)
 
    >[!NOTE]
    >
    >如果不使用特殊工作区[!DNL Munchkin]代码，则将向帐户设置时创建的默认分区分配用户。 默认情况下，它名为“[!UICONTROL Default]”，但此名称可能已更改。
 
-1. 为&#x200B;**[!UICONTROL Tracking Code Type]**&#x200B;选择&#x200B;**[!UICONTROL Asynchronous]**。
-
-   ![](assets/add-munchkin-tracking-code-to-your-website-9.png)
-
 1. 复制JavaScript跟踪代码以添加到您的网站。
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-10.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-6.png)
 
    >[!CAUTION]
    >
    >请勿使用此屏幕快照中显示的代码 — 您必须使用帐户中显示的唯一代码。
 
 1. 将跟踪代码放在网页的`<head>`元素中。 访问此页面的新用户已分配给此分区。
-
-   ![](assets/add-munchkin-tracking-code-to-your-website-11.png)
 
    >[!CAUTION]
    >
@@ -135,23 +123,27 @@ Marketo的自定义JavaScript跟踪代码（称为[!DNL Munchkin]）可跟踪访
 
 1. 在您的[!DNL My Marketo]中，单击&#x200B;**[!UICONTROL Analytics]**&#x200B;磁贴。
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-12.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-7.png)
 
 1. 单击 **[!UICONTROL Web Page Activity]**。
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-13.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-8.png)
 
-1. 单击&#x200B;**[!UICONTROL Setup]**&#x200B;选项卡，双击&#x200B;**[!UICONTROL Activity Source]**。
+1. 单击 **[!UICONTROL Setup]** 选项卡。
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-14.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-9.png)
+
+1. 双击&#x200B;**[!UICONTROL Activity Source]**。
+
+   ![](assets/add-munchkin-tracking-code-to-your-website-10.png)
 
 1. 将[!UICONTROL Activity Source]更改为&#x200B;**[!UICONTROL Anonymous Visitors (including ISPs)]**&#x200B;并单击&#x200B;**[!UICONTROL Apply]**。
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-15.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-11.png)
 
 1. 单击 **[!UICONTROL Report]** 选项卡。
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-16.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-12.png)
 
    >[!NOTE]
    >
