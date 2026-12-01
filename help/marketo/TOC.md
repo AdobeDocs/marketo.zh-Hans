@@ -4,9 +4,9 @@ user-guide-title: Marketo 指南
 user-guide-description: Marketo 产品文档
 feature-set: Marketo Engage
 nudge: toc-retry
-source-git-commit: 57f148c56e1d0690db8abdac5ba22dfeed20c35f
+source-git-commit: a30f1b345b1f1df875e6bb1b9a4624de050747d8
 workflow-type: tm+mt
-source-wordcount: '8953'
+source-wordcount: '8954'
 ht-degree: 96%
 ---
 
@@ -499,6 +499,7 @@ ht-degree: 96%
       + [调查潜在客户](product-docs/coworker-for-marketo/skills/investigate-leads.md)
       + [导入潜在客户](product-docs/coworker-for-marketo/skills/import-leads.md)
       + [验证程序](product-docs/coworker-for-marketo/skills/validate-programs.md)
+      + {hide-from-toc}[可观测性](product-docs/coworker-for-marketo/skills/observability.md)
     + [MARKETO MCP](https://experienceleague.adobe.com/zh-hans/docs/marketo-developer/marketo/mcp-server)
   + CX Enterprise Coworker面板 {#coworker-panel}
     + {hide-from-toc}[概述](product-docs/coworker-panel/overview.md)
