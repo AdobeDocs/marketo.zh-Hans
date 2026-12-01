@@ -4,7 +4,7 @@ title: 表面洞察
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: 93860bbe8ed1d8396c0d97692fe45609932cc060
+source-git-commit: 3b17378e0bddc10239dd9370ee0d6038312a4cd6
 workflow-type: tm+mt
 source-wordcount: '1250'
 ht-degree: 1%
@@ -142,9 +142,9 @@ Surface Insights包括多种类型的问题。 您可用的功能取决于您的
 - “显示网络研讨会课程的每次成功成本。”
 - “哪些项目对管道的影响最大？”
 
-### 潜在客户数据库 {#lead-database}
+### 人员/潜在客户数据库 {#database}
 
-- “总结一下我的潜在客户数据库：可销售的与已退出的与无效的。”
+- “概述我的数据库：可销售数据库与选择退出数据库与无效数据库。”
 - “我的线索来自哪里？”
 - “哪些来源的无效电子邮件率最低？”
 - “过去12个月每月都有新的销售线索。”
