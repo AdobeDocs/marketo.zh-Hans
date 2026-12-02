@@ -16,9 +16,9 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: a1d03d3aa38dbc3bac35338fefbd3368c2db5611
 workflow-type: tm+mt
-source-wordcount: '119'
+source-wordcount: '112'
 ht-degree: 4%
 ---
 # 将[!DNL Zoom]添加为[!DNL LaunchPoint]服务 {#add-zoom-as-a-launchpoint-service}
@@ -35,33 +35,29 @@ Marketo管理您的[!DNL Zoom]注册和出席情况。
 
 1. 在“我的Marketo”中，单击&#x200B;**[!UICONTROL Admin]**。
 
+1. 单击 **[!UICONTROL LaunchPoint]**。
+
    ![](assets/add-zoom-as-a-launchpoint-service-1.png)
 
-1. 单击 **[!UICONTROL LaunchPoint]**。
+1. Select **[!UICONTROL New]**，然后&#x200B;**[!UICONTROL New Service]**。
 
    ![](assets/add-zoom-as-a-launchpoint-service-2.png)
 
-1. 选择&#x200B;**[!UICONTROL New]**，然后选择&#x200B;**[!UICONTROL New Service]**。
+1. 输入&#x200B;**[!UICONTROL Display Name]**。 在&#x200B;**[!UICONTROL Service]**&#x200B;下，选择&#x200B;**[!UICONTROL Zoom]**。
 
    ![](assets/add-zoom-as-a-launchpoint-service-3.png)
 
-1. 输入&#x200B;**[!UICONTROL Display Name]**。 在&#x200B;**[!UICONTROL Service]**&#x200B;下，选择&#x200B;**[!UICONTROL Zoom]**。
+1. 单击 **[!UICONTROL Log Into Zoom]**。
 
    ![](assets/add-zoom-as-a-launchpoint-service-4.png)
 
-1. 单击 **[!UICONTROL Log Into Zoom]**。
-
-   ![](assets/add-zoom-as-a-launchpoint-service-5.png)
-
 1. 在[!DNL Zoom]登录窗口中，输入您的[!DNL Zoom]凭据，然后单击&#x200B;**[!UICONTROL Sign in]**。
-
-   ![](assets/add-zoom-as-a-launchpoint-service-6.png)
 
 1. 窗口关闭后，单击&#x200B;**[!UICONTROL Create]**。
 
-   ![](assets/add-zoom-as-a-launchpoint-service-7.png)
+   ![](assets/add-zoom-as-a-launchpoint-service-5.png)
 
-您的[!DNL Zoom]帐户现在已与Marketo同步，并且可以在[!UICONTROL LaunchPoint]区域找到。
+您的[!DNL Zoom]帐户现已与Marketo同步。
 
 >[!CAUTION]
 >

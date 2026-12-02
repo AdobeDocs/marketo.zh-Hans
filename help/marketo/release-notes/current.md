@@ -26,10 +26,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
+source-git-commit: 6f823ac98e7a64b7fcdd718184b98c2399353037
 workflow-type: tm+mt
-source-wordcount: '608'
-ht-degree: 10%
+source-wordcount: '604'
+ht-degree: 9%
 ---
 # 发行说明： 2026年11月 {#release-notes-nov-26}
 
@@ -59,9 +59,9 @@ Adobe Dynamic Chat 的专用发行说明[可在此处查看](/help/marketo/relea
    <td> </td>
   </tr>
   <tr>
-   <td><strong>可观察性技能</strong>：用纯语言提问，以了解您的Marketo Engage环境中的活动（例如，人员字段的更改内容，促销活动为什么有或没有采取行动等）。</td>
+   <td><strong>Surface Insights技能</strong>：用浅显语言提问，以了解您的Marketo Engage数据。 探索报告和分析，调查资产和促销活动使用情况，及其他更多内容。</td>
    <td>已发布</td>
-   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/observability.md" target="_blank">可观测性</a></td>
+   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/surface-insights.md" target="_blank">表面洞察</a></td>
   </tr>
   <tr>
    <td> </td>
