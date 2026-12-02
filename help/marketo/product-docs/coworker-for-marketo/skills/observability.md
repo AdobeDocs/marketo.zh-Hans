@@ -4,14 +4,14 @@ title: 可观测性
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: 2529742d787a4cf42c21f983ee4ca3926b7fe5cf
+source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
 workflow-type: tm+mt
-source-wordcount: '1159'
+source-wordcount: '1160'
 ht-degree: 0%
 ---
 # 可观测性 {#observability}
 
-用简单的语言提问，以了解您的Marketo实例中的活动，例如，人员的字段发生了什么变化，促销活动为什么会出现或未出现效果，某人如何加入列表，是否发送了电子邮件，或者计划运行了什么活动。
+用浅显的语言提问，以了解您的Marketo Engage环境中的活动，例如，人员的字段发生了什么变化，某项营销活动为什么会出现或未出现效果，某人如何加入列表，是否发送了电子邮件，或者计划运行了什么活动。
 
 ## 关于可观察性技能 {#about-the-observability-skill}
 

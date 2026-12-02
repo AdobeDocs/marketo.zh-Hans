@@ -26,9 +26,9 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57f148c56e1d0690db8abdac5ba22dfeed20c35f
+source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
 workflow-type: tm+mt
-source-wordcount: '576'
+source-wordcount: '608'
 ht-degree: 10%
 ---
 # 发行说明： 2026年11月 {#release-notes-nov-26}
@@ -52,6 +52,16 @@ Adobe Dynamic Chat 的专用发行说明[可在此处查看](/help/marketo/relea
    <td><strong>个人级别的电子邮件跟踪</strong>：个人级别的电子邮件跟踪覆盖允许您控制个人的电子邮件打开和点击跟踪；支持同意和隐私要求。</td>
    <td>已发布</td>
    <td><a href="/help/marketo/product-docs/administration/email-setup/email-tracking-at-person-level.md" target="_blank">人员级别的电子邮件跟踪</a></td>
+  </tr>
+  <tr>
+   <td> </td>
+   <td> </td>
+   <td> </td>
+  </tr>
+  <tr>
+   <td><strong>可观察性技能</strong>：用纯语言提问，以了解您的Marketo Engage环境中的活动（例如，人员字段的更改内容，促销活动为什么有或没有采取行动等）。</td>
+   <td>已发布</td>
+   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/observability.md" target="_blank">可观测性</a></td>
   </tr>
   <tr>
    <td> </td>
