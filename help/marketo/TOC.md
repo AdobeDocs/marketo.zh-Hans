@@ -4,7 +4,7 @@ user-guide-title: Marketo 指南
 user-guide-description: Marketo 产品文档
 feature-set: Marketo Engage
 nudge: toc-retry
-source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
+source-git-commit: 6f823ac98e7a64b7fcdd718184b98c2399353037
 workflow-type: tm+mt
 source-wordcount: '8954'
 ht-degree: 96%
@@ -492,15 +492,15 @@ ht-degree: 96%
     + 技能 {#skills}
       + [产品知识](product-docs/coworker-for-marketo/skills/product-knowledge.md)
       + [可调用代理](product-docs/coworker-for-marketo/skills/callable-agents.md)
-      + {hide-from-toc}[表面分析](product-docs/coworker-for-marketo/skills/surface-insights.md)
+      + [表面洞察](product-docs/coworker-for-marketo/skills/surface-insights.md)
       + [构建程序](product-docs/coworker-for-marketo/skills/build-programs.md)
       + [规划活动](product-docs/coworker-for-marketo/skills/plan-campaigns.md)
       + {hide-from-toc}[克隆程序](product-docs/coworker-for-marketo/skills/clone-program.md)
       + [调查潜在客户](product-docs/coworker-for-marketo/skills/investigate-leads.md)
       + [导入潜在客户](product-docs/coworker-for-marketo/skills/import-leads.md)
       + [验证程序](product-docs/coworker-for-marketo/skills/validate-programs.md)
-      + [可观测性](product-docs/coworker-for-marketo/skills/observability.md)
-    + [MARKETO MCP](https://experienceleague.adobe.com/zh-hans/docs/marketo-developer/marketo/mcp-server)
+      + {hide-from-toc}[可观测性](product-docs/coworker-for-marketo/skills/observability.md)
+    + [MARKETO MCP](https://experienceleague.adobe.com/en/docs/marketo-developer/marketo/mcp-server)
   + CX Enterprise Coworker面板 {#coworker-panel}
     + {hide-from-toc}[概述](product-docs/coworker-panel/overview.md)
   + CRM 同步 {#crm-sync}
