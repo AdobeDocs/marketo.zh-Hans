@@ -4,9 +4,9 @@ title: 可调用代理
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: 44aea0fb30c2793856e910d7ecc638e2e661a6a9
+source-git-commit: bd5f1409b343f2825fa1d66fdf70bc2093514701
 workflow-type: tm+mt
-source-wordcount: '1930'
+source-wordcount: '1964'
 ht-degree: 1%
 ---
 # 可调用代理 {#callable-agents}
@@ -98,7 +98,7 @@ ht-degree: 1%
 
 ### 另存为草稿或发布 {#save-as-a-draft-or-publish}
 
-选择&#x200B;**[!UICONTROL Save]**&#x200B;将代理另存为草稿。 草稿可以编辑，但不能作为Smart Campaign流量步骤使用。 在代理准备就绪后，选择&#x200B;**[!UICONTROL Save and publish]**。 Marketo Engage将代理作为流程步骤提供，并在确认发布后返回到代理列表。 选择要离开而不保存的&#x200B;**[!UICONTROL Cancel]**。
+Select **[!UICONTROL Save]**&#x200B;以将代理另存为草稿。 草稿可以编辑，但不能作为Smart Campaign流量步骤使用。 在代理准备就绪后，执行Select **[!UICONTROL Save and publish]**。 Marketo Engage将代理作为流程步骤提供，并在确认发布后返回到代理列表。 Select **[!UICONTROL Cancel]**&#x200B;离开而不保存。
 
 | 状态 | 含义 | 可用操作 |
 | --- | --- | --- |
@@ -108,7 +108,7 @@ ht-degree: 1%
 
 ### 编辑、检查使用情况或删除 {#edit-check-usage-or-delete}
 
-- 选择草稿上的&#x200B;**[!UICONTROL Edit]**&#x200B;以更改草稿。 **[!UICONTROL Save]**&#x200B;让您在页面上停留并显示“代理已保存”确认。 您还可以选择&#x200B;**[!UICONTROL Save and publish]**、**[!UICONTROL Cancel]**&#x200B;或&#x200B;**[!UICONTROL Delete]**。
+- 草稿上的Select **[!UICONTROL Edit]**&#x200B;以进行更改。 **[!UICONTROL Save]**&#x200B;让您在页面上停留并显示“代理已保存”确认。 您还可以选择&#x200B;**[!UICONTROL Save and publish]**、**[!UICONTROL Cancel]**&#x200B;或&#x200B;**[!UICONTROL Delete]**。
 - 已发布的代理会被冻结，因为Smart Campaigns可能依赖于它们。 创建新代理以进行更改。
 - 在删除代理或更改其活动设置之前，请查看&#x200B;**[!UICONTROL Used by]**&#x200B;以查看哪些智能营销活动引用代理。
 - 当Smart Campaign仍在使用代理时，您无法删除该代理。 从每个列出的活动中删除代理的流程步骤，然后删除代理。
@@ -140,7 +140,6 @@ ht-degree: 1%
 | 输出字段 | 1-20；每个字段都必须映射到可更新的潜在客户字段 |
 | 输出字段名称 | 最多64个字符；字母、数字和下划线；以字母或下划线开头；唯一 |
 | 输出字段说明 | 最多512个字符 |
-| 每个请求的潜在客户 | 来自Marketo Engage的多达1,000个并行处理的潜在客户 |
 
 ## 内容筛选和数据处理 {#content-screening-and-data-handling}
 
@@ -157,6 +156,8 @@ ht-degree: 1%
 1. 代理独立处理每个潜在客户并返回配置的输出字段。
 1. Marketo Engage将结果写入映射的潜在客户字段。 更改的字段还会显示为标准数据值更改活动。
 1. 活动将进入下一步。
+
+处理时间会因服务需求而异。 多余的请求将排入队列，处理速度可能会减慢，从而公平地管理客户之间的需求。 在异常高的需求期间，请求可能会被拒绝。
 
 处理是异步的。 流步骤将等待结果到Marketo Engage中的流步骤等待窗口。 如果一个商机失败（例如，由于超时），则该商机将收到错误活动，而其他商机将继续。 每个结果都显示在潜在客户的活动日志中，供可调用座席使用。
 
@@ -190,7 +191,7 @@ ht-degree: 1%
 | 您无法编辑已发布的代理。 | 已发布的代理已冻结。 创建新代理以进行更改。 |
 | 您无法删除代理。 | 使用代理从列出的每个Smart Campaign中删除其流步骤，然后删除它。 |
 | 字段名称报告为保留。 | 请选择其他输出字段名称，如`qualificationReason`，然后重新保存。 |
-| 某些潜在客户会收到错误活动。 | 检查商机的活动日志。 单个故障（包括超时或内容策略违规）不会影响其他潜在客户。 |
+| 某些潜在客户会收到错误活动。 | 检查潜在客户的活动日志，了解错误详细信息。 由于超时、内容策略违规或异常高的服务需求，可能会发生错误。 一个潜在客户的失败不会阻止处理其他潜在客户。 |
 | 意外结果。 | 使说明更加具体，添加示例，优化字段说明，然后使用一小部分潜在客户再次测试。 |
 
 ## 后续步骤 {#next-steps}
