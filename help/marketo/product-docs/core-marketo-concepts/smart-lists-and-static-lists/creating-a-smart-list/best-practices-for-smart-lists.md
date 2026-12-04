@@ -25,10 +25,10 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '592'
-ht-degree: 2%
+source-wordcount: '589'
+ht-degree: 1%
 ---
 # 智能列表最佳做法 {#best-practices-for-smart-lists}
 
@@ -40,7 +40,7 @@ ht-degree: 2%
 >
 >**每个Marketo Engage用户都不一样。** 数据库越大，处理过程就越多。 存储的活动越多，搜索这些活动所需的时间就越长。
 >
->如果您遇到速度变慢的问题，请尝试下面的提示。 如果问题仍然存在，请联系[Marketo支持](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"}。
+>如果您遇到速度变慢的问题，请尝试下面的提示。 如果问题仍然存在，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans){target="_blank"}。
 
 1. **限制历史记录 —**&#x200B;历史记录筛选器（也称为活动筛选器）是资源最密集、最耗时的操作之一。 如果必须使用它们，请尝试将日期范围限制在尽可能短的时间，这会减少可搜索的数据集。 此外，日期范围不会取代保留期。 例如：如果您查询的活动具有90天的保留期，并且您选择“过去100天”，则仅返回过去90天的结果。 可以在此处[&#128279;](https://nation.marketo.com/t5/knowledgebase/marketo-activities-data-retention-policy/ta-p/251480){target="_blank"}找到活动保留期。
 1. **限制嵌套智能列表 —**&#x200B;创建新智能列表时，请限制使用的“智能列表成员”过滤器的数量。 这称为嵌套智能列表，引用的每个智能列表都将增加处理时间。 请改为引用静态列表或利用[分段](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/create-a-segmentation.md){target="_blank"}。

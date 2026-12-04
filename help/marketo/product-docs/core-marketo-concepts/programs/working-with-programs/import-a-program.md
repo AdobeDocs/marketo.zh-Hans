@@ -33,10 +33,10 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1890727c45729d801a123686fc3ffc102b76048e
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '558'
-ht-degree: 4%
+source-wordcount: '555'
+ht-degree: 2%
 ---
 # 导入项目 {#import-a-program}
 
@@ -63,9 +63,9 @@ ht-degree: 4%
    >
    >* “程序导入”仅适用于启用了导入程序权限的角色的用户。 了解有关[管理用户角色和权限的详细信息](/help/marketo/product-docs/administration/users-and-roles/managing-user-roles-and-permissions.md){target="_blank"}。
    >
-   >* 要将沙盒帐户连接到您的实时订阅，请联系[Marketo支持](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"}。
+   >* 要将沙盒帐户连接到您的实时订阅，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans){target="_blank"}。
 
-1. 选择要导入的Marketo **[!UICONTROL Subscription]**&#x200B;和程序。 单击 **[!UICONTROL Next]**。
+1. Select a Marketo **[!UICONTROL Subscription]**&#x200B;和要导入的程序。 单击 **[!UICONTROL Next]**。
 
    ![](assets/import-a-program-3.png)
 

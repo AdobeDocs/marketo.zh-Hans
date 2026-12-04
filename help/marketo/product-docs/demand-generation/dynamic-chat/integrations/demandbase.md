@@ -13,13 +13,11 @@ feature_v2:
 subfeature_v2:
   - id: c942e9f6-ed06-481a-abdd-1195363d1452
     internal-label: Dynamic Chat
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 221
-ht-degree: 13%
-
+source-wordcount: '218'
+ht-degree: 10%
 ---
-
 # Demandbase {#demandbase}
 
 Demandbase 用户可在 Dynamic Chat 中使用 Demandbase 人员属性进行对话定向、条件化品牌展示及自定义路由。
@@ -38,13 +36,13 @@ Demandbase 用户可在 Dynamic Chat 中使用 Demandbase 人员属性进行对�
 
 1. 在&#x200B;_集成名称_&#x200B;下拉列表中，选择&#x200B;**Adobe Dynamic Chat**。
 
-1. 选择&#x200B;**服务器端**&#x200B;单选按钮。
+1. Select **服务器端**&#x200B;单选按钮。
 
 1. 单击&#x200B;**创建**。
 
 1. 使用&#x200B;_复制_&#x200B;图标，复制页面底部的API令牌字符串。
 
-1. 提交具有[Marketo支持](https://nation.marketo.com/t5/support/ct-p/Support)的票证，并提供API令牌字符串以激活Demandbase集成。
+1. 提交具有[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans)的票证，并提供API令牌字符串以激活Demandbase集成。
 
 >[!NOTE]
 >

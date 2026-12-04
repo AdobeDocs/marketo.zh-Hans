@@ -13,10 +13,10 @@ feature_v2:
 subfeature_v2:
   - id: d5c7388a-594e-4d15-9b39-98d6ce479e8b
     internal-label: Microsoft Dynamics
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '290'
-ht-degree: 5%
+source-wordcount: '287'
+ht-degree: 2%
 ---
 # 第1步（共4步）：安装具有资源所有者密码控制连接的Marketo解决方案 {#step-1-of-4-install-the-marketo-solution-ropc}
 
@@ -25,7 +25,7 @@ ht-degree: 5%
 >[!CAUTION]
 >
 >* 在初始同步完成之前，请勿启用自定义实体同步。 初始同步完成后，您将收到电子邮件通知。
->* 如果您为[!DNL Dynamics]同步启用了多重身份验证(MFA)，则必须禁用它才能使[!DNL Dynamics]与Marketo正确同步。 有关其他信息，请联系[Marketo支持](https://nation.marketo.com/t5/Support/ct-p/Support)。
+>* 如果您为[!DNL Dynamics]同步启用了多重身份验证(MFA)，则必须禁用它才能使[!DNL Dynamics]与Marketo正确同步。 有关其他信息，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans)。
 
 >[!NOTE]
 >
@@ -51,7 +51,7 @@ ht-degree: 5%
 
    ![](assets/image2015-3-19-8-3a34-3a8.png)
 
-1. 单击 **[!UICONTROL Choose File]**。 选择您[下载的Marketo潜在客户管理解决方案](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/sync-setup/download-the-marketo-lead-management-solution.md)。 单击 **[!UICONTROL Next]**。
+1. 单击 **[!UICONTROL Choose File]**。 您[下载了Select Marketo潜在客户管理解决方案](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/sync-setup/download-the-marketo-lead-management-solution.md)。 单击 **[!UICONTROL Next]**。
 
    ![](assets/image2015-10-9-14-3a44-3a14.png)
 

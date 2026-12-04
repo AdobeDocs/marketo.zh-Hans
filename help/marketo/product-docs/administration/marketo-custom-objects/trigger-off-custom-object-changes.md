@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '199'
-ht-degree: 9%
+source-wordcount: '196'
+ht-degree: 6%
 ---
 # 基于自定义对象更改触发 {#trigger-off-custom-object-changes}
 
@@ -36,7 +36,7 @@ ht-degree: 9%
 >
 >* 作为触发器，而不是过滤器
 >
->联系[Marketo支持](https://nation.marketo.com/t5/Support/ct-p/Support)以启用自定义对象更改触发器。
+>联系[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans)以启用自定义对象更改触发器。
 
 在智能营销活动的智能列表中，您可以在将自定义对象添加到人员或公司时触发流量操作。 您还可以创建一个在自定义对象中使用&#x200B;_change_&#x200B;作为触发器的智能列表。 例如，使用它可在课程名称更新时发送电子邮件。
 

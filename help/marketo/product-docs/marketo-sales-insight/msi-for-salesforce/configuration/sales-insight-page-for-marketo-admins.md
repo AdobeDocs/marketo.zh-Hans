@@ -22,10 +22,10 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '376'
-ht-degree: 3%
+source-wordcount: '373'
+ht-degree: 2%
 ---
 # 面向Marketo管理员的[!DNL Sales Insight]页面 {#sales-insight-page-for-marketo-admins}
 
@@ -58,11 +58,11 @@ Marketo管理员在[!DNL Sales Insight]中具有特定权限。 了解以下内�
 
    ![](assets/five.png)
 
-1. 选择要用于星号的字段。
+1. Select要用于星星的字段。
 
    ![](assets/six.png)
 
-1. 选择要用于火焰的字段。
+1. Select要用于火焰的字段。
 
    ![](assets/seven.png)
 
@@ -101,7 +101,7 @@ Marketo管理员在[!DNL Sales Insight]中具有特定权限。 了解以下内�
 
 **令牌过期：**
 
-可在功能管理器中控制令牌过期时间。 要启用/禁用此功能，请联系[Marketo支持](https://nation.marketo.com/t5/Support/ct-p/Support)。 启用后，所有Marketo令牌将在10分钟内过期。 禁用后，Marketo令牌将不会过期。
+可在功能管理器中控制令牌过期时间。 要启用/禁用此功能，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans)。 启用后，所有Marketo令牌将在10分钟内过期。 禁用后，Marketo令牌将不会过期。
 
 在启用令牌过期之前生成的令牌将不会具有可供验证的过期时间，因此即使当前启用了功能，它们也不会过期。
 

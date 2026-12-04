@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1890727c45729d801a123686fc3ffc102b76048e
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '287'
-ht-degree: 3%
+source-wordcount: '255'
+ht-degree: 6%
 ---
 # 将[!DNL BrightTALK]连接到Marketo {#connect-brighttalk-to-marketo}
 
@@ -49,46 +49,40 @@ ht-degree: 3%
 
 1. 返回&#x200B;**[!UICONTROL Admin]**&#x200B;区域。
 
-   ![](assets/connect-brighttalk-to-marketo-1.png)
-
 1. 在&#x200B;**[!UICONTROL Integration]**&#x200B;下，单击&#x200B;**[!UICONTROL LaunchPoint]**。
 
-   ![](assets/connect-brighttalk-to-marketo-2.png)
+   ![](assets/connect-brighttalk-to-marketo-1.png)
 
 1. 点击 **[!UICONTROL New]** 下拉菜单，并选择 **[!UICONTROL New Service]**。
 
+   ![](assets/connect-brighttalk-to-marketo-2.png)
+
+1. 输入您选择的&#x200B;**[!UICONTROL Display Name]**。 点击 **[!UICONTROL Service]** 下拉菜单，并选择 **[!UICONTROL Custom]**。
+
    ![](assets/connect-brighttalk-to-marketo-3.png)
-
-1. 输入您选择的&#x200B;**[!UICONTROL Display Name]**。 单击&#x200B;**[!UICONTROL Service]**&#x200B;下拉菜单并选择&#x200B;**[!UICONTROL Custom]** （请&#x200B;_不_&#x200B;选择[!DNL BrightTALK]）。
-
-   ![](assets/connect-brighttalk-to-marketo-4.png)
-
-   >[!CAUTION]
-   >
-   >切记不要在下拉列表中选择[!DNL BrightTALK]。 此字段正在删除中，选择它可能会导致您的[!DNL Marketo/BrightTALK]集成产生严重问题。
 
 1. 输入您选择的[!UICONTROL Description]。 单击&#x200B;**[!UICONTROL API Only User]**&#x200B;下拉列表并选择您在步骤5中创建的[!DNL BrightTALK API User]。 单击 **[!UICONTROL Create]**。
 
-   ![](assets/connect-brighttalk-to-marketo-5.png)
+   ![](assets/connect-brighttalk-to-marketo-4.png)
 
 1. 单击刚刚创建的自定义服务的&#x200B;**[!UICONTROL View Details]**。
 
+   ![](assets/connect-brighttalk-to-marketo-5.png)
+
+1. 复制并保存&#x200B;**[!UICONTROL Client ID]**&#x200B;和&#x200B;**[!UICONTROL Client Secret]**。 单击 **[!UICONTROL Close]**。
+
    ![](assets/connect-brighttalk-to-marketo-6.png)
-
-1. 复制（并保存）**[!UICONTROL Client ID]**&#x200B;和&#x200B;**[!UICONTROL Client Secret]**。 单击 **[!UICONTROL Close]**。
-
-   ![](assets/connect-brighttalk-to-marketo-7.png)
 
 1. 在&#x200B;**[!UICONTROL Integration]**&#x200B;下，选择&#x200B;**[!UICONTROL Web Services]**。
 
+   ![](assets/connect-brighttalk-to-marketo-7.png)
+
+1. 在&#x200B;**[!UICONTROL Rest API]**&#x200B;下，复制并保存&#x200B;**[!UICONTROL Endpoint]**&#x200B;和&#x200B;**[!UICONTROL Identity]**。
+
    ![](assets/connect-brighttalk-to-marketo-8.png)
-
-1. 在&#x200B;**[!UICONTROL Rest API]**&#x200B;下，复制（并保存）**[!UICONTROL Endpoint]**&#x200B;和&#x200B;**[!UICONTROL Identity]**。
-
-   ![](assets/connect-brighttalk-to-marketo-9.png)
 
 ## [!DNL BrightTALK]中的其他步骤 {#additional-steps-in-brighttalk}
 
-1. 从步骤3返回到[!DNL BrightTALK]连接器设置屏幕，并输入您在步骤12和14中保存的凭据。
+1. 从步骤3返回到[!DNL BrightTALK]连接器设置屏幕，并输入您复制和保存的所有凭据。
 
 凭据通过身份验证后，您已正式将[!DNL BrightTALK]连接到Marketo。 下一步是确定要同步的数据字段。 如果您需要这方面的帮助，请联系[BrightTALK支持](https://www.brighttalk.com/){target="_blank"}。

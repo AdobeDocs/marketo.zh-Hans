@@ -20,10 +20,10 @@ subfeature_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '1533'
-ht-degree: 2%
+source-wordcount: '1527'
+ht-degree: 1%
 ---
 # 非本地MS [!DNL Dynamics]集成的[!DNL Sales Insight] {#sales-insight-for-non-native-ms-dynamics-integrations}
 
@@ -31,7 +31,7 @@ ht-degree: 2%
 
 >[!PREREQUISITES]
 >
->* 在开始设置MSI之前，已为您的Marketo实例启用“MSI非本地”功能。 如果不是，并且您已经购买该功能，请联系[Marketo支持](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}。 如果您尚未购买此功能，请联系Adobe客户团队（您的客户经理）。
+>* 在开始设置MSI之前，已为您的Marketo实例启用“MSI非本地”功能。 如果不是，并且您已经购买该功能，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans){target="_blank"}。 如果您尚未购买此功能，请联系Adobe客户团队（您的客户经理）。
 >* 下载自定义同步[&#128279;](https://mktg-cdn.marketo.com/community/MarketoSalesInsight_NonNative.zip){target="_blank"}的MSI包。
 >* 具有MSI安装程序的MS Dynamics订阅（我们当前仅支持[Dynamics Online](/help/marketo/product-docs/marketo-sales-insight/msi-for-microsoft-dynamics/installing/install-and-configure-marketo-sales-insight-in-microsoft-dynamics-online.md){target="_blank"}）。
 >* Marketo REST API [已成功设置](https://experienceleague.adobe.com/zh-hans/docs/marketo-developer/marketo/rest/rest-api){target="_blank"}。 公开的CRUD API将是执行非本机同步的基础。
@@ -274,6 +274,6 @@ ht-degree: 2%
 
    >[!NOTE]
    >
-   >对于Lead/Contacts和Accounts对象类型：在使用Marketo Sales Insights时，Marketo支持使用您自己的自定义字段作为外部ID字段。 如果您需要关于此自定义设置的帮助，请联系[Marketo支持](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}。
+   >对于Lead/Contacts和Accounts对象类型：在使用Marketo Sales Insights时，Marketo支持使用您自己的自定义字段作为外部ID字段。 如果您需要关于此自定义设置的帮助，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans){target="_blank"}。
 
    正确使用外部字段是成功进行非本机同步的关键。 如果您未能在某些视图中查看数据，则可能是因为某个字段未正确同步。 例如，如果在查看“帐户”下的MSI构件时，没有显示商机的活动和有趣的时刻，则可能是商机的公司或帐户未正确同步。 在指定外部字段时对此潜在客户执行GET请求将帮助您验证该潜在客户是否正确同步。 此外，Marketo中外部销售人员的电子邮件必须与MS Dynamics中该用户的电子邮件匹配。 如果电子邮件不匹配，数据可能不会显示在MS Dynamics的Marketo选项卡中。

@@ -16,10 +16,10 @@ feature_v2:
 subfeature_v2:
   - id: edda586e-0147-48f2-b791-992622a00783
     internal-label: Landing pages
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '867'
-ht-degree: 14%
+source-wordcount: '855'
+ht-degree: 10%
 ---
 # 为登录页面添加 SSL {#add-ssl-to-your-landing-pages}
 
@@ -41,11 +41,11 @@ SSL（安全套接字层）加密允许您确保Marketo Engage实例的所有登
 
    ![](assets/add-ssl-to-your-landing-pages-1.png)
 
-1. 从树中选择&#x200B;**登陆页面**。 在&#x200B;**规则**&#x200B;选项卡中，单击&#x200B;**新建**&#x200B;下拉列表，然后选择&#x200B;**新建域别名**。
+1. 树中的Select **登录页面**。 在&#x200B;**规则**&#x200B;选项卡中，单击&#x200B;**新建**&#x200B;下拉列表，然后选择&#x200B;**新建域别名**。
 
    ![](assets/add-ssl-to-your-landing-pages-2.png)
 
-1. 输入您的&#x200B;_域别名_&#x200B;和&#x200B;_默认页面_。 选中&#x200B;**生成SSL证书**&#x200B;复选框。 完成后单击&#x200B;**创建**。
+1. 输入您的&#x200B;_域别名_&#x200B;和&#x200B;_默认页面_。 Select **生成SSL证书**&#x200B;复选框。 完成后单击&#x200B;**创建**。
 
    ![](assets/add-ssl-to-your-landing-pages-3.png)
 
@@ -63,7 +63,7 @@ SSL（安全套接字层）加密允许您确保Marketo Engage实例的所有登
    >
    >如果需要，您还可以在此处修改域名（需要有效的域）。
 
-1. 选中“生成SSL证书”复选框，然后单击保存。
+1. Select“生成SSL证书”复选框，然后单击保存。
 
    ![](assets/add-ssl-to-your-landing-pages-5.png)
 
@@ -79,7 +79,7 @@ SSL（安全套接字层）加密允许您确保Marketo Engage实例的所有登
 
 1. 在页面上，选择顶部的&#x200B;**[!UICONTROL Rules]**&#x200B;选项卡。
 
-1. 选择要编辑的域别名行，然后单击顶部的&#x200B;**[!UICONTROL Add SSL]**。
+1. Select要编辑的域别名行，然后单击顶部的&#x200B;**[!UICONTROL Add SSL]**。
 
    ![管理区域 — 集成>登陆页面 — “规则”选项卡 — 选择域别名](./assets/admin-landing-pages-rules-add-ssl.png){width="800" zoomable="yes"}
 
@@ -123,7 +123,7 @@ SSL（安全套接字层）加密允许您确保Marketo Engage实例的所有登
   </tr>
   <tr>
     <td><i>创建域时遇到意外错误。 请联系支持人员以获取帮助。</i></td>
-    <td>发生意外错误。 请收集日志和错误详细信息，并将问题升级至<a href="https://nation.marketo.com/t5/support/ct-p/Support" target="_blank">Marketo支持</a>。</td>
+    <td>发生意外错误。 请收集日志和错误详细信息，并将问题升级至<a href="https://experienceleague.adobe.com/support/v2/?lang=zh-Hans" target="_blank">Marketo支持</a>。</td>
   </tr>
 </tbody></table>
 
@@ -131,8 +131,8 @@ SSL（安全套接字层）加密允许您确保Marketo Engage实例的所有登
 
 * 将域的&#x200B;**DNS映射到Marketo Engage**：在UI中添加域之前，必须[将CNAME映射到Marketo提供的域](https://experienceleague.adobe.com/zh-hans/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}。
 
-* **自定义SSL**：如果您需要自定义SSL，请提交[支持票证](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}。 请勿使用自助复选框来创建SSL。
+* **自定义SSL**：如果您需要自定义SSL，请提交[支持票证](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans){target="_blank"}。 请勿使用自助复选框来创建SSL。
 
-* **预先存在的SSL**：在添加域时，系统会检查预先存在的SSL，这些SSL可能在之前已手动创建。 如果您遇到此验证，请在不选择SSL创建的情况下创建您的域，我们将为您连接它们。 [联系支持人员](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}以获取更多详细信息或选项。
+* **预先存在的SSL**：在添加域时，系统会检查预先存在的SSL，这些SSL可能在之前已手动创建。 如果您遇到此验证，请在不选择SSL创建的情况下创建您的域，我们将为您连接它们。 [联系支持人员](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans){target="_blank"}以获取更多详细信息或选项。
 
-* **删除域**：自动删除域&#x200B;**不会**&#x200B;删除SSL证书。 此护栏可防止导致网站没有SSL证书的用户错误。 如果您确实要删除SSL证书，请[联系支持人员](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}。
+* **删除域**：自动删除域&#x200B;**不会**&#x200B;删除SSL证书。 此护栏可防止导致网站没有SSL证书的用户错误。 如果您确实要删除SSL证书，请[联系支持人员](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans){target="_blank"}。

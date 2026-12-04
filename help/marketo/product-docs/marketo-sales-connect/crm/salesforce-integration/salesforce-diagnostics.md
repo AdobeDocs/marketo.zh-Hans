@@ -21,9 +21,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '1369'
+source-wordcount: '1366'
 ht-degree: 0%
 ---
 # [!DNL Salesforce]诊断 {#salesforce-diagnostics}
@@ -65,7 +65,7 @@ ht-degree: 0%
 **类别：**&#x200B;其他
 **消息：**&#x200B;无法引用已转换的潜在客户
 **发生什么情况：**&#x200B;我们正在尝试在联系人和潜在客户的最近活动日志记录期间记录到已转换的潜在客户。 也看过几个这样的推介会。
-**疑难解答步骤：**&#x200B;请向我们的[支持团队](https://nation.marketo.com/t5/Support/ct-p/Support)报告任何此类实例。
+**疑难解答步骤：**&#x200B;请向我们的[支持团队](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans)报告任何此类实例。
 
 <br> 
 
@@ -169,7 +169,7 @@ ht-degree: 0%
 
 **错误：** INVALID_TYPE
 **类别：**&#x200B;访问/验证
-**消息：** CreatedDate， （从任务中选择ID） FROM Lead WHERE Email=&#39;emailid&#39;^ERROR at `Row:1:Column:53sObject`不支持&#39;Lead&#39;类型。 如果您尝试使用自定义对象，请确保在实体名称后附加“__c”。 请参考您的WSDL或描述调用以获取适当的名称
+**消息：** CreatedDate， （来自任务的SELECT ID） FROM Lead WHERE Email=&#39;emailid&#39;^ERROR at `Row:1:Column:53sObject`类型&#39;Lead&#39;不受支持。 如果您尝试使用自定义对象，请确保在实体名称后附加“__c”。 请参考您的WSDL或描述调用以获取适当的名称
 **发生的情况：**&#x200B;我们正在尝试从Salesforce查询用户无权访问的对象类型。 这很可能与用户无权访问Lead对象有关。
 **疑难解答步骤：**&#x200B;授予对Salesforce中Lead对象的读取和更新访问权限，或者关闭对Lead记录的电子邮件日志记录和最近活动日志记录。
 

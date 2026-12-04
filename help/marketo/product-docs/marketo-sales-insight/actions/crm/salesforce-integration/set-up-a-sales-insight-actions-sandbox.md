@@ -6,13 +6,11 @@ TQID: https://experienceleague.adobe.com/ZHly-bUFbbQwoOD-rheE4vfLCihBCplRjT0SNib
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 693
-ht-degree: 3%
-
+source-wordcount: '690'
+ht-degree: 2%
 ---
-
 # 设置 Sales Insight Actions 沙盒 {#set-up-a-sales-insight-actions-sandbox}
 
 >[!NOTE]
@@ -41,9 +39,9 @@ ht-degree: 3%
 
 1. 导航到&#x200B;**管理员**。
 
-1. 选择&#x200B;**销售Insight**。
+1. Select **销售Insight**。
 
-1. 选择&#x200B;**操作配置**。
+1. Select **操作配置**。
 
    >[!IMPORTANT]
    >
@@ -77,7 +75,7 @@ ht-degree: 3%
 
 ## 请求转换您的操作实例，使其与您的Salesforce沙盒兼容 {#request-your-actions-instance-be-converted}
 
-1. 联系[Marketo Engage支持](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}，请求将您新的Sales Insight Actions实例配置为与Salesforce沙盒兼容。
+1. 联系[Marketo Engage支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans){target="_blank"}，请求将您新的Sales Insight Actions实例配置为与Salesforce沙盒兼容。
 
 1. 尝试使用toutapp.com/login页面上的“使用Salesforce登录”按钮登录，以测试所有内容均已正确配置。
 

@@ -14,10 +14,10 @@ feature_v2:
     internal-label: Database
   - id: 412786a7-b8da-5b9d-8c3f-2539a3faad9f
     internal-label: Sales Insight Actions
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '627'
-ht-degree: 4%
+source-wordcount: '624'
+ht-degree: 3%
 ---
 # 销售洞察操作管理员设置指南 {#sales-insight-actions-admin-setup-guide}
 
@@ -27,7 +27,7 @@ ht-degree: 4%
 
 >[!PREREQUISITES]
 >
->* 与Adobe客户团队（您的客户经理）确认已为您的Marketo Engage帐户启用MSI操作（如果您没有客户经理，请联系[Marketo支持](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}）。
+>* 与Adobe客户团队（您的客户经理）确认已为您的Marketo Engage帐户启用MSI操作（如果您没有客户经理，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans){target="_blank"}）。
 >* 必须设置您的Marketo/Salesforce同步。
 
 <table>
@@ -75,7 +75,7 @@ ht-degree: 4%
    >
    >如果您在集成信息卡上未看到客户端ID和客户端密钥，请通过邀请第一个用户激活您的操作实例，此时您会看到客户端ID和客户端密钥出现。
 
-1. 单击&#x200B;**销售Insight**，然后单击&#x200B;**操作配置**。 从要邀请的Marketo管理员列表中选择并单击&#x200B;**发送邀请**。
+1. 单击&#x200B;**销售Insight**，然后单击&#x200B;**操作配置**。 从Marketo管理员列表中选取Select以邀请并单击&#x200B;**发送邀请**。
 
    ![](assets/msi-actions-admin-guide-2.png)
 

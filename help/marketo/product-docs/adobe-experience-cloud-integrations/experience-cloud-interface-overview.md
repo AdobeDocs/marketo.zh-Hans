@@ -17,13 +17,11 @@ feature_v2:
 subfeature_v2:
   - id: d1956f52-ecfd-4e01-8941-47af238acb0d
     internal-label: Help center
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 312
-ht-degree: 55%
-
+source-wordcount: '309'
+ht-degree: 53%
 ---
-
 # Adobe Experience Cloud 界面概述 {#adobe-experience-cloud-interface-overview}
 
 Adobe Experience Cloud 界面在外观和体验上与 Adobe Experience Cloud 的应用程序与服务保持一致。 但是，它不仅仅是一种新设计。 它是一个单页应用程序，可在单个实例中提供用户体验。
@@ -38,7 +36,7 @@ Adobe Experience Cloud 界面在外观和体验上与 Adobe Experience Cloud 的
 
 >[!NOTE]
 >
->您的下拉菜单可能会因您订阅的Adobe Experience Cloud产品而异。
+>您的下拉菜单可能因您订阅的Adobe Experience Cloud产品而异。
 
 ## 新增功能 {#new-features}
 
@@ -64,15 +62,15 @@ Adobe Experience Cloud 界面在外观和体验上与 Adobe Experience Cloud 的
 
 **Adobe 设置**
 
-单击您的轮廓图标以更改语言或其他适用于整个 Adobe 的偏好设置。
+单击您的个人资料图标以更改语言或其他适用于整个 Adobe 的偏好设置。
 
 ![](assets/unified-shell-overview-5.png)
 
 ## 常见问题解答 {#faq}
 
-**我无法通过Experience Cloud界面登录到[!DNL Marketo Engage]。 可能存在什么问题？**
+**我无法通过Experience Cloud界面登录[!DNL Marketo Engage]。 可能存在什么问题？**
 
-如果您可以登录 Adobe Experience Cloud，但随后出现“页面加载失败”错误，则问题可能出在 [!DNL Marketo Engage] 端。 请联系[Marketo支持](https://nation.marketo.com/t5/support/ct-p/Support)以获取帮助。
+如果您可以登录 Adobe Experience Cloud，但随后出现“页面加载失败”错误，则问题可能出在 [!DNL Marketo Engage] 端。 请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans)以获取帮助。
 
 **用户历史记录、全局搜索、Marketo 通知和任务栏到哪里去了？**
 

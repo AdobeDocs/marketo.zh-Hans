@@ -28,10 +28,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '635'
-ht-degree: 36%
+source-wordcount: '632'
+ht-degree: 35%
 ---
 # 发行说明：2025 年 1 月 {#release-notes-jan-25}
 
@@ -56,7 +56,7 @@ Adobe Dynamic Chat 的专用发行说明[可在此处查看](/help/marketo/relea
   </tr>
     <tr>
    <td><strong>新电子邮件Designer</strong>：在Marketo Engage中使用新的本机电子邮件Designer创建现代而高效的电子邮件。 访问其中一个预设计的现成电子邮件模板，或轻松创建您自己的模板。 使用动态内容并从Adobe Experience Manager云服务访问图像。 使用Content Accelerator Gen-AI功能大规模创建创新和性能优异的电子邮件。
-   <p><img src="assets/note-icon.png" alt="注释图标"> 注意：要访问新的电子邮件设计器，必须将您的Marketo Engage订阅迁移到<a href="https://experienceleague.adobe.com/zh-hans/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview">Adobe Identity Management System (IMS)</a>。 如果您的订阅尚未完成迁移，且希望加快进度，请联系 Adobe 客户团队（您的客户经理）或 <a href="https://nation.marketo.com/t5/support/ct-p/Support">Marketo 支持团队</a>。 要访问Content Accelerator Gen-AI功能，请联系Adobe客户团队。</td>
+   <p><img src="assets/note-icon.png" alt="注释图标"> 注意：要访问新的电子邮件设计器，必须将您的Marketo Engage订阅迁移到<a href="https://experienceleague.adobe.com/zh-hans/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview">Adobe Identity Management System (IMS)</a>。 如果您的订阅尚未完成迁移，且希望加快进度，请联系 Adobe 客户团队（您的客户经理）或 <a href="https://experienceleague.adobe.com/support/v2/?lang=zh-Hans">Marketo 支持团队</a>。 要访问Content Accelerator Gen-AI功能，请联系Adobe客户团队。</td>
    <td>已发布</td>
    <td><a href="/help/marketo/product-docs/email-marketing/email-designer/overview.md">电子邮件设计器概述</a></td>
   </tr>
