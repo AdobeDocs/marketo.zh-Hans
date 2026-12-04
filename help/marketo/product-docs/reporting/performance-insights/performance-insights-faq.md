@@ -99,7 +99,7 @@ MPI会计算您的所有机会是否都包含在Analytics中。 否则，系统�
 
 ## 我想使用自定义Salesforce Opportunity字段而不是Salesforce Opportunity Amount标准字段来报告收入。 MPI允许我执行此操作吗？ {#i-want-to-use-a-custom-salesforce-opportunity-field-for-revenue-reporting-instead-of-the-standard-salesforce-opportunity-amount-field-will-mpi-allow-me-to-do-that}
 
-可以。 [Marketo支持](https://experienceleague.adobe.com/support/v2/)能够将Marketo的Opportunity Amount字段重新映射到自定义Salesforce Opportunity字段，只要该字段类型为货币。 由于MPI指向Marketo Opportunity amount字段，因此MPI可以使用重新映射的自定义Salesforce字段中的数据。
+可以。 [Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans)能够将Marketo的Opportunity Amount字段重新映射到自定义Salesforce Opportunity字段，只要该字段类型为货币。 由于MPI指向Marketo Opportunity amount字段，因此MPI可以使用重新映射的自定义Salesforce字段中的数据。
 
 >[!NOTE]
 >

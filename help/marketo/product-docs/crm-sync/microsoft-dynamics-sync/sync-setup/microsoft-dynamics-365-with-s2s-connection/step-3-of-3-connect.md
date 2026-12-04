@@ -34,7 +34,7 @@ ht-degree: 1%
 
 >[!IMPORTANT]
 >
->如果您从Basic Authentication升级到[!DNL OAuth]，则需要联系[Marketo支持](https://experienceleague.adobe.com/support/v2/)以获取有关更新其他参数的帮助。 启用此功能将暂时停止同步，直到输入新凭据并重新启用同步为止。 如果您希望恢复到旧的身份验证模式，可以禁用该功能（直到2022年4月）。
+>如果您从Basic Authentication升级到[!DNL OAuth]，则需要联系[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans)以获取有关更新其他参数的帮助。 启用此功能将暂时停止同步，直到输入新凭据并重新启用同步为止。 如果您希望恢复到旧的身份验证模式，可以禁用该功能（直到2022年4月）。
 
 >[!NOTE]
 >

@@ -32,7 +32,7 @@ ht-degree: 86%
 
 >[!IMPORTANT]
 >
->由 Adobe Connect 提供支持的交互式网络研讨会是一项内置了与 Adobe Connect 集成的功能。 您对交互式网络研讨会的使用将受附加条款与条件的约束。 查看您的合同或[联系Adobe](https://experienceleague.adobe.com/support/v2/){target="_blank"}以查询其他条款和条件。
+>由 Adobe Connect 提供支持的交互式网络研讨会是一项内置了与 Adobe Connect 集成的功能。 您对交互式网络研讨会的使用将受附加条款与条件的约束。 查看您的合同或[联系Adobe](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans){target="_blank"}以查询其他条款和条件。
 
 ## 什么是交互式网络研讨会？ {#what-is-interactive-webinars}
 

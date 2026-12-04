@@ -65,7 +65,7 @@ ht-degree: 0%
 **类别：**&#x200B;其他
 **消息：**&#x200B;无法引用已转换的潜在客户
 **发生什么情况：**&#x200B;我们正在尝试在联系人和潜在客户的最近活动日志记录期间记录到已转换的潜在客户。 也看过几个这样的推介会。
-**疑难解答步骤：**&#x200B;请向我们的[支持团队](https://experienceleague.adobe.com/support/v2/)报告任何此类实例。
+**疑难解答步骤：**&#x200B;请向我们的[支持团队](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans)报告任何此类实例。
 
 <br> 
 

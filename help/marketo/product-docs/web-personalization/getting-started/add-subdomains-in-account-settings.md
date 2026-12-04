@@ -49,4 +49,4 @@ ht-degree: 4%
 
    >[!NOTE]
    >
-   >如果要将&#x200B;_主_&#x200B;域添加到帐户，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/)。
+   >如果要将&#x200B;_主_&#x200B;域添加到帐户，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans)。

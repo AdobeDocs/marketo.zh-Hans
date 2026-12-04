@@ -123,16 +123,16 @@ SSL（安全套接字层）加密允许您确保Marketo Engage实例的所有登
   </tr>
   <tr>
     <td><i>创建域时遇到意外错误。 请联系支持人员以获取帮助。</i></td>
-    <td>发生意外错误。 请收集日志和错误详细信息，并将问题升级至<a href="https://experienceleague.adobe.com/support/v2/" target="_blank">Marketo支持</a>。</td>
+    <td>发生意外错误。 请收集日志和错误详细信息，并将问题升级至<a href="https://experienceleague.adobe.com/support/v2/?lang=zh-Hans" target="_blank">Marketo支持</a>。</td>
   </tr>
 </tbody></table>
 
 ## 注意事项 {#things-to-note}
 
-* 将域的&#x200B;**DNS映射到Marketo Engage**：在UI中添加域之前，必须[将CNAME映射到Marketo提供的域](https://experienceleague.adobe.com/en/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}。
+* 将域的&#x200B;**DNS映射到Marketo Engage**：在UI中添加域之前，必须[将CNAME映射到Marketo提供的域](https://experienceleague.adobe.com/zh-hans/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}。
 
-* **自定义SSL**：如果您需要自定义SSL，请提交[支持票证](https://experienceleague.adobe.com/support/v2/){target="_blank"}。 请勿使用自助复选框来创建SSL。
+* **自定义SSL**：如果您需要自定义SSL，请提交[支持票证](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans){target="_blank"}。 请勿使用自助复选框来创建SSL。
 
-* **预先存在的SSL**：在添加域时，系统会检查预先存在的SSL，这些SSL可能在之前已手动创建。 如果您遇到此验证，请在不选择SSL创建的情况下创建您的域，我们将为您连接它们。 [联系支持人员](https://experienceleague.adobe.com/support/v2/){target="_blank"}以获取更多详细信息或选项。
+* **预先存在的SSL**：在添加域时，系统会检查预先存在的SSL，这些SSL可能在之前已手动创建。 如果您遇到此验证，请在不选择SSL创建的情况下创建您的域，我们将为您连接它们。 [联系支持人员](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans){target="_blank"}以获取更多详细信息或选项。
 
-* **删除域**：自动删除域&#x200B;**不会**&#x200B;删除SSL证书。 此护栏可防止导致网站没有SSL证书的用户错误。 如果您确实要删除SSL证书，请[联系支持人员](https://experienceleague.adobe.com/support/v2/){target="_blank"}。
+* **删除域**：自动删除域&#x200B;**不会**&#x200B;删除SSL证书。 此护栏可防止导致网站没有SSL证书的用户错误。 如果您确实要删除SSL证书，请[联系支持人员](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans){target="_blank"}。

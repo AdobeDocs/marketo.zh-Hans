@@ -18,4 +18,4 @@ ht-degree: 29%
 ---
 # 我的帐户被锁定了。 我该怎么办？ {#i-got-locked-out-of-my-account-what-do-i-do}
 
-如果登录尝试次数过多，您的帐户将被锁定。 请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/#)以获取解锁帮助。
+如果登录尝试次数过多，您的帐户将被锁定。 请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans#)以获取解锁帮助。

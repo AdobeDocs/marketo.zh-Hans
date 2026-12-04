@@ -44,7 +44,7 @@ ht-degree: 74%
 
 >[!CAUTION]
 >
->工作区的设置可能较为复杂。 联系[Marketo支持](https://experienceleague.adobe.com/support/v2/)以了解他们是否适合您。
+>工作区的设置可能较为复杂。 联系[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans)以了解他们是否适合您。
 
 工作区是 Marketo 中彼此独立的区域，用于存放项目、登陆页面、电子邮件等营销资源。 工作区可供多位用户共同使用。 每位用户可以访问一个或多个工作区。
 
@@ -136,7 +136,7 @@ ht-degree: 74%
 
 ## 人员分区 {#person-partitions}
 
-人员分区的作用类似于独立的数据库。 每个分区都有自己独立的人员数据，不会与其他分区进行去重或混合。 如果您的业务用例需要具有相同电子邮件地址的重复记录，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/)。
+人员分区的作用类似于独立的数据库。 每个分区都有自己独立的人员数据，不会与其他分区进行去重或混合。 如果您的业务用例需要具有相同电子邮件地址的重复记录，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans)。
 
 您可以按以下配置方式将人员分区分配给[工作区](create-a-new-workspace.md)：
 

@@ -52,7 +52,7 @@ ht-degree: 8%
 
    >[!NOTE]
    >
-   >虽然您无法自行选择&#x200B;_公司_&#x200B;对象，但可以通过联系[Marketo支持](https://experienceleague.adobe.com/support/v2/){target="_blank"}来请求它。
+   >虽然您无法自行选择&#x200B;_公司_&#x200B;对象，但可以通过联系[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans){target="_blank"}来请求它。
 
 1. 选择字段&#x200B;_[!UICONTROL Type]_。 这将更改它在Marketo的智能列表和表单中的呈现方式。
 

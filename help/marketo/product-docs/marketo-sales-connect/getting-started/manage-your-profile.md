@@ -35,7 +35,7 @@ ht-degree: 3%
 
 >[!NOTE]
 >
->您的电子邮件地址设置为仅查看。 如果您还需要更改此设置，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/)。
+>您的电子邮件地址设置为仅查看。 如果您还需要更改此设置，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans)。
 
 您还可以在此部分中更改密码。 本文档概述了这些步骤。
 

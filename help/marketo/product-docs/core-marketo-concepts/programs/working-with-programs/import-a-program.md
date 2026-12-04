@@ -63,7 +63,7 @@ ht-degree: 2%
    >
    >* “程序导入”仅适用于启用了导入程序权限的角色的用户。 了解有关[管理用户角色和权限的详细信息](/help/marketo/product-docs/administration/users-and-roles/managing-user-roles-and-permissions.md){target="_blank"}。
    >
-   >* 要将沙盒帐户连接到您的实时订阅，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/){target="_blank"}。
+   >* 要将沙盒帐户连接到您的实时订阅，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans){target="_blank"}。
 
 1. Select a Marketo **[!UICONTROL Subscription]**&#x200B;和要导入的程序。 单击 **[!UICONTROL Next]**。
 

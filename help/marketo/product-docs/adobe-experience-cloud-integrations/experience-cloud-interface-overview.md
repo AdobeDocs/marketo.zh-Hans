@@ -70,7 +70,7 @@ Adobe Experience Cloud 界面在外观和体验上与 Adobe Experience Cloud 的
 
 **我无法通过Experience Cloud界面登录[!DNL Marketo Engage]。 可能存在什么问题？**
 
-如果您可以登录 Adobe Experience Cloud，但随后出现“页面加载失败”错误，则问题可能出在 [!DNL Marketo Engage] 端。 请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/)以获取帮助。
+如果您可以登录 Adobe Experience Cloud，但随后出现“页面加载失败”错误，则问题可能出在 [!DNL Marketo Engage] 端。 请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans)以获取帮助。
 
 **用户历史记录、全局搜索、Marketo 通知和任务栏到哪里去了？**
 

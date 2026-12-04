@@ -21,7 +21,7 @@ ht-degree: 1%
 ---
 # 使用企业密钥为[!DNL Outlook]安装Marketo加载项 {#install-the-marketo-add-in-for-outlook-with-an-enterprise-key}
 
-很多时候，销售代表对他们的笔记本电脑没有管理权限，他们的IT团队负责远程安装所有软件。 可以使用企业密钥（位于“管理员”的“Sales Insight”部分）以这种方式安装适用于Outlook的Marketo加载项。 如果未看到“查看企业密钥”按钮，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/)以启用它。
+很多时候，销售代表对他们的笔记本电脑没有管理权限，他们的IT团队负责远程安装所有软件。 可以使用企业密钥（位于“管理员”的“Sales Insight”部分）以这种方式安装适用于Outlook的Marketo加载项。 如果未看到“查看企业密钥”按钮，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans)以启用它。
 
 >[!PREREQUISITES]
 >

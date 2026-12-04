@@ -85,7 +85,7 @@ ht-degree: 82%
 
 完成上述流程后，请通知您的营销团队。
 
-`4` **联系 [Adobe 支持](https://experienceleague.adobe.com/support/v2/){target="_blank"}以启动 SSL 证书的配置流程。**
+`4` **联系 [Adobe 支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans){target="_blank"}以启动 SSL 证书的配置流程。**
 
 该流程最多可能需要 3 个工作日才能完成。
 
@@ -295,7 +295,7 @@ DMARC 有两种对齐方式：DKIM 对齐和 SPF 对齐。
 
   * 为品牌化 Return-Path 域配置 DMARC
 
-* 如果您通过专用IP从Marketo Engage发送邮件，但尚未实现标记的return-path，或者不确定您是否实施了，请打开具有[Adobe支持](https://experienceleague.adobe.com/support/v2/){target="_blank"}的票证。
+* 如果您通过专用IP从Marketo Engage发送邮件，但尚未实现标记的return-path，或者不确定您是否实施了，请打开具有[Adobe支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans){target="_blank"}的票证。
 
 * 如果您通过共享IP池从Marketo Engage发送邮件，则可以通过[在此处应用](https://na-sjg.marketo.com/lp/marketoprivacydemo/Trusted-IP-Sending-Range-Program.html){target="_blank"}来查看您是否符合受信任IP的条件。 对于使用 Marketo Engage Trusted IP 发送电子邮件的客户，将免费提供品牌化 Return-Path。 如果获批该项目，请联系 Adobe 支持以配置品牌化 Return-Path。
 

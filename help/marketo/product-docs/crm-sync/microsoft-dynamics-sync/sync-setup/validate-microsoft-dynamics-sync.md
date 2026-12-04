@@ -26,7 +26,7 @@ ht-degree: 2%
 
 >[!CAUTION]
 >
->如果您为[!DNL Dynamics]同步启用了多重身份验证(MFA)，则必须禁用它才能使[!DNL Dynamics]与Marketo正确同步。 有关其他信息，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/)。
+>如果您为[!DNL Dynamics]同步启用了多重身份验证(MFA)，则必须禁用它才能使[!DNL Dynamics]与Marketo正确同步。 有关其他信息，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans)。
 
 ## 在Marketo中运行验证同步 {#run-validate-sync-in-marketo}
 

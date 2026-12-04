@@ -26,4 +26,4 @@ ht-degree: 11%
 
 1. 断开连接后，单击&#x200B;**[!UICONTROL Connect to Google]**。
 
-   重新连接后，请返回Gmail并刷新页面，然后再次尝试发送电子邮件。 如果仍然不起作用，请[将票证](https://experienceleague.adobe.com/support/v2/)提交给我们的支持团队。
+   重新连接后，请返回Gmail并刷新页面，然后再次尝试发送电子邮件。 如果仍然不起作用，请[将票证](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans)提交给我们的支持团队。

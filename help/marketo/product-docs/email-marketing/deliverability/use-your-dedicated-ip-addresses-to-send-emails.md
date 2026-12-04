@@ -51,8 +51,8 @@ ht-degree: 5%
 
 >[!TIP]
 >
->保持数据库干净以保持高可投放性。 [Adobe要求](https://www.adobe.com/legal/terms/aup.html)客户只向已选择加入/请求接收电子邮件的用户发送营销通信。 请勿发送未经请求的电子邮件。
+>保持数据库干净以保持高可投放性。 [Adobe要求](https://www.adobe.com/cn/legal/terms/aup.html)客户只向已选择加入/请求接收电子邮件的用户发送营销通信。 请勿发送未经请求的电子邮件。
 
 >[!CAUTION]
 >
->如果您看到大量跳出或出现任何其他问题，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/)。 要获得更集中的支持，以了解如何维护干净的数据库并提高与项目的互动，可聘用Marketo的电子邮件可投放性顾问来获取自定义服务包。
+>如果您看到大量跳出或出现任何其他问题，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans)。 要获得更集中的支持，以了解如何维护干净的数据库并提高与项目的互动，可聘用Marketo的电子邮件可投放性顾问来获取自定义服务包。

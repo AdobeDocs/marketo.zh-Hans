@@ -101,7 +101,7 @@ Marketo管理员在[!DNL Sales Insight]中具有特定权限。 了解以下内�
 
 **令牌过期：**
 
-可在功能管理器中控制令牌过期时间。 要启用/禁用此功能，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/)。 启用后，所有Marketo令牌将在10分钟内过期。 禁用后，Marketo令牌将不会过期。
+可在功能管理器中控制令牌过期时间。 要启用/禁用此功能，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans)。 启用后，所有Marketo令牌将在10分钟内过期。 禁用后，Marketo令牌将不会过期。
 
 在启用令牌过期之前生成的令牌将不会具有可供验证的过期时间，因此即使当前启用了功能，它们也不会过期。
 

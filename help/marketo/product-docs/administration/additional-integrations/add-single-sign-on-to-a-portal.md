@@ -79,7 +79,7 @@ Marketo可充当SAML服务提供商(SP)，并依赖外部身份提供程序(IdP)
 
    >[!NOTE]
    >
-   >如果在&#x200B;**[!UICONTROL Admin]**&#x200B;下未看到&#x200B;**[!UICONTROL Single Sign-On]**，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/){target="_blank"}。
+   >如果在&#x200B;**[!UICONTROL Admin]**&#x200B;下未看到&#x200B;**[!UICONTROL Single Sign-On]**，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans){target="_blank"}。
 
 1. 在&#x200B;**[!UICONTROL SAML Settings]**&#x200B;部分下，单击&#x200B;**[!UICONTROL Edit]**。
 

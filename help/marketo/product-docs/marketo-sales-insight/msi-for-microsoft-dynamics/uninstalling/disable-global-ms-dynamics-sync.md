@@ -37,4 +37,4 @@ ht-degree: 10%
 
    >[!NOTE]
    >
-   >如果您在实例中未看到[!UICONTROL Disable Sync]按钮，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/)。
+   >如果您在实例中未看到[!UICONTROL Disable Sync]按钮，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans)。

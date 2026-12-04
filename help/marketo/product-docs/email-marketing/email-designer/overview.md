@@ -47,7 +47,7 @@ Email Designer为旧版电子邮件编辑器提供了一个现代化的替代方
 
 +++了解如何访问电子邮件设计器。
 
-要访问Email Designer，必须将您的Marketo Engage订阅迁移到[Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/zh-hans/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)。 如果尚未迁移您的帐户，请联系Adobe客户团队（客户经理）或[Marketo支持](https://experienceleague.adobe.com/support/v2/)。
+要访问Email Designer，必须将您的Marketo Engage订阅迁移到[Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/zh-hans/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)。 如果尚未迁移您的帐户，请联系Adobe客户团队（客户经理）或[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans)。
 
 ### 添加用户 {#add-users}
 

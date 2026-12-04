@@ -42,7 +42,7 @@ Demandbase 用户可在 Dynamic Chat 中使用 Demandbase 人员属性进行对�
 
 1. 使用&#x200B;_复制_&#x200B;图标，复制页面底部的API令牌字符串。
 
-1. 提交具有[Marketo支持](https://experienceleague.adobe.com/support/v2/)的票证，并提供API令牌字符串以激活Demandbase集成。
+1. 提交具有[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans)的票证，并提供API令牌字符串以激活Demandbase集成。
 
 >[!NOTE]
 >

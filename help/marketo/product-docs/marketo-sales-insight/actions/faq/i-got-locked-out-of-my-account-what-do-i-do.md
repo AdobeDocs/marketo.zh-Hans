@@ -17,4 +17,4 @@ ht-degree: 34%
 ---
 # 我的帐户被锁定了。 我该怎么办？ {#i-got-locked-out-of-my-account-what-do-i-do}
 
-目前，解锁帐户的唯一方法是联系[Marketo支持](https://experienceleague.adobe.com/support/v2/#)。
+目前，解锁帐户的唯一方法是联系[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans#)。

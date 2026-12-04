@@ -22,4 +22,4 @@ ht-degree: 16%
 
 首先，确保它不在您的垃圾邮件文件夹中。
 
-如果在该处找不到电子邮件，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/)。
+如果在该处找不到电子邮件，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans)。

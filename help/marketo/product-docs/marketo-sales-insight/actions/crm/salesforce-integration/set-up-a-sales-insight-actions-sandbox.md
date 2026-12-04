@@ -75,7 +75,7 @@ ht-degree: 2%
 
 ## 请求转换您的操作实例，使其与您的Salesforce沙盒兼容 {#request-your-actions-instance-be-converted}
 
-1. 联系[Marketo Engage支持](https://experienceleague.adobe.com/support/v2/){target="_blank"}，请求将您新的Sales Insight Actions实例配置为与Salesforce沙盒兼容。
+1. 联系[Marketo Engage支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans){target="_blank"}，请求将您新的Sales Insight Actions实例配置为与Salesforce沙盒兼容。
 
 1. 尝试使用toutapp.com/login页面上的“使用Salesforce登录”按钮登录，以测试所有内容均已正确配置。
 

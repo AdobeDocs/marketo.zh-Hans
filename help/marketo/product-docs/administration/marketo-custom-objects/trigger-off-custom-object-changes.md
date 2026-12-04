@@ -36,7 +36,7 @@ ht-degree: 6%
 >
 >* 作为触发器，而不是过滤器
 >
->联系[Marketo支持](https://experienceleague.adobe.com/support/v2/)以启用自定义对象更改触发器。
+>联系[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans)以启用自定义对象更改触发器。
 
 在智能营销活动的智能列表中，您可以在将自定义对象添加到人员或公司时触发流量操作。 您还可以创建一个在自定义对象中使用&#x200B;_change_&#x200B;作为触发器的智能列表。 例如，使用它可在课程名称更新时发送电子邮件。
 

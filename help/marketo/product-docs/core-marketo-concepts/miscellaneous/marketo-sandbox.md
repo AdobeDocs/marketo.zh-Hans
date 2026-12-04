@@ -49,7 +49,7 @@ Marketo Engage沙盒是在生产环境中实施之前用于测试目的的附加
 
 ## 实例复制 {#instance-copy}
 
-您可以提交支持案例，请求一次性实例副本以填充沙盒。 但是，实例副本不会带来&#x200B;_所有_。 有关详细信息，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/)。
+您可以提交支持案例，请求一次性实例副本以填充沙盒。 但是，实例副本不会带来&#x200B;_所有_。 有关详细信息，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/?lang=zh-Hans)。
 
 >[!NOTE]
 >
