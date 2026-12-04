@@ -21,10 +21,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '192'
-ht-degree: 12%
+source-wordcount: '189'
+ht-degree: 8%
 ---
 # 在 Marketo 中创建自定义字段 {#create-a-custom-field-in-marketo}
 
@@ -52,7 +52,7 @@ ht-degree: 12%
 
    >[!NOTE]
    >
-   >虽然您无法自行选择&#x200B;_公司_&#x200B;对象，但可以通过联系[Marketo支持](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}来请求它。
+   >虽然您无法自行选择&#x200B;_公司_&#x200B;对象，但可以通过联系[Marketo支持](https://experienceleague.adobe.com/support/v2/){target="_blank"}来请求它。
 
 1. 选择字段&#x200B;_[!UICONTROL Type]_。 这将更改它在Marketo的智能列表和表单中的呈现方式。
 
@@ -62,7 +62,7 @@ ht-degree: 12%
 
    ![](assets/create-a-custom-field-in-marketo-5.png)
 
-1. 输入您希望它在Marketo中显示的&#x200B;_[!UICONTROL Name]_（自动生成&#x200B;_[!UICONTROL API Name]_）。 请仔细选择，因为保存后无法重命名它。 完成后，单击 **[!UICONTROL Create]**。
+1. 输入您希望它在Marketo中显示的&#x200B;_[!UICONTROL Name]_（自动生成_[!UICONTROL API Name]_）。 请仔细选择，因为保存后无法重命名它。 完成后，单击 **[!UICONTROL Create]**。
 
 >[!CAUTION]
 >

@@ -10,10 +10,10 @@ product_v2:
 feature_v2:
   - id: 412786a7-b8da-5b9d-8c3f-2539a3faad9f
     internal-label: Sales Insight Actions
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '112'
-ht-degree: 12%
+source-wordcount: '109'
+ht-degree: 6%
 ---
 # 验证您的电子邮件 {#verify-your-email}
 
@@ -41,4 +41,4 @@ ht-degree: 12%
 
 >[!NOTE]
 >
->如果没有收到验证电子邮件，请检查垃圾邮件文件夹。 如果不存在，请联系[Marketo支持](https://nation.marketo.com/t5/Support/ct-p/Support)。
+>如果没有收到验证电子邮件，请检查垃圾邮件文件夹。 如果不存在，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/)。

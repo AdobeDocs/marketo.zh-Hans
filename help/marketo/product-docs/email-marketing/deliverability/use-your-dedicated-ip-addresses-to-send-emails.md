@@ -19,10 +19,10 @@ subfeature_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '452'
-ht-degree: 7%
+source-wordcount: '449'
+ht-degree: 5%
 ---
 # 使用专用 IP 地址发送电子邮件 {#use-your-dedicated-ip-addresses-to-send-emails}
 
@@ -51,8 +51,8 @@ ht-degree: 7%
 
 >[!TIP]
 >
->保持数据库干净以保持高可投放性。 [Adobe要求](https://www.adobe.com/cn/legal/terms/aup.html)客户只向已选择加入/请求接收电子邮件的用户发送营销通信。 请勿发送未经请求的电子邮件。
+>保持数据库干净以保持高可投放性。 [Adobe要求](https://www.adobe.com/legal/terms/aup.html)客户只向已选择加入/请求接收电子邮件的用户发送营销通信。 请勿发送未经请求的电子邮件。
 
 >[!CAUTION]
 >
->如果您看到大量跳出或出现任何其他问题，请联系[Marketo支持](https://nation.marketo.com/t5/Support/ct-p/Support)。 要获得更集中的支持，以了解如何维护干净的数据库并提高与项目的互动，可聘用Marketo的电子邮件可投放性顾问来获取自定义服务包。
+>如果您看到大量跳出或出现任何其他问题，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/)。 要获得更集中的支持，以了解如何维护干净的数据库并提高与项目的互动，可聘用Marketo的电子邮件可投放性顾问来获取自定义服务包。

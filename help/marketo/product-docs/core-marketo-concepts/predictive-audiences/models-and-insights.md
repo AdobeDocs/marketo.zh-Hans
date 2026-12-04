@@ -15,10 +15,10 @@ topic_v2:
     internal-label: Data quality
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '227'
-ht-degree: 5%
+source-wordcount: '224'
+ht-degree: 2%
 ---
 # 模型与洞察 {#models-and-insights}
 
@@ -34,7 +34,7 @@ ht-degree: 5%
 
 ![图像1](assets/models-and-insights-1.png)
 
-* **训练状态**：指示模型是否正在积极训练（改进预测）。 每两周自动进行一次培训。 任何处于&#x200B;_处理_&#x200B;状态的模型最多可能需要24小时才能完成。 对于任何&#x200B;_失败_&#x200B;模型，请联系[Marketo支持](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"}。
+* **训练状态**：指示模型是否正在积极训练（改进预测）。 每两周自动进行一次培训。 任何处于&#x200B;_处理_&#x200B;状态的模型最多可能需要24小时才能完成。 对于任何&#x200B;_失败_&#x200B;模型，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/){target="_blank"}。
 * **评分状态**：指示模型是否正在主动计算计划成员的预测（可能性百分比）。
 * **性能**：根据数据完整性和数据质量对模型运行状况进行分类（请参阅下文）。
 * **数据完整性**：存在/完成的数据属性的百分比。

@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '496'
-ht-degree: 5%
+source-wordcount: '490'
+ht-degree: 2%
 ---
 # 潜在客户到帐户匹配 {#lead-to-account-matching}
 
@@ -58,11 +58,11 @@ Marketo商机帐户匹配遵循以下4个步骤流程：
 
 >[!NOTE]
 >
->如果您使用Salesforce中的LeanData进行商机帐户匹配，Marketo将具有集成，该集成会将匹配项同步到您的Marketo实例。 要启用该功能，请联系[Marketo支持](https://nation.marketo.com/t5/Support/ct-p/Support)了解以下如何设置LeanData。
+>如果您使用Salesforce中的LeanData进行商机帐户匹配，Marketo将具有集成，该集成会将匹配项同步到您的Marketo实例。 要启用该功能，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/)了解以下如何设置LeanData。
 
 ## 将精益数据用于销售线索与帐户匹配 {#using-leandata-for-lead-to-account-matching}
 
-在[Marketo支持](https://nation.marketo.com/t5/Support/ct-p/Support)为您的帐户启用LeanData后，请按照以下步骤进行设置。
+在[Marketo支持](https://experienceleague.adobe.com/support/v2/)为您的帐户启用LeanData后，请按照以下步骤进行设置。
 
 1. 在Salesforce中，单击左侧导航栏中的&#x200B;**[!UICONTROL Setup Home]**。
 

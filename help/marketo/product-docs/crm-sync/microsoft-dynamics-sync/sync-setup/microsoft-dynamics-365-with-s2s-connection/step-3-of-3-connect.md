@@ -14,10 +14,10 @@ feature_v2:
 subfeature_v2:
   - id: d5c7388a-594e-4d15-9b39-98d6ce479e8b
     internal-label: Microsoft Dynamics
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '447'
-ht-degree: 2%
+source-wordcount: '444'
+ht-degree: 1%
 ---
 # 第3步（共3步）：将Marketo解决方案与服务器到服务器连接连接 {#step-3-of-3-connect-microsoft-dynamics-with-marketo-solution-s2s}
 
@@ -34,7 +34,7 @@ ht-degree: 2%
 
 >[!IMPORTANT]
 >
->如果您从Basic Authentication升级到[!DNL OAuth]，则需要联系[Marketo支持](https://nation.marketo.com/t5/support/ct-p/Support)以获取有关更新其他参数的帮助。 启用此功能将暂时停止同步，直到输入新凭据并重新启用同步为止。 如果您希望恢复到旧的身份验证模式，可以禁用该功能（直到2022年4月）。
+>如果您从Basic Authentication升级到[!DNL OAuth]，则需要联系[Marketo支持](https://experienceleague.adobe.com/support/v2/)以获取有关更新其他参数的帮助。 启用此功能将暂时停止同步，直到输入新凭据并重新启用同步为止。 如果您希望恢复到旧的身份验证模式，可以禁用该功能（直到2022年4月）。
 
 >[!NOTE]
 >
@@ -70,19 +70,19 @@ ht-degree: 2%
    >
    >Marketo中的用户名必须与CRM中应用程序用户的[电子邮件地址](https://docs.microsoft.com/en-us/power-platform/admin/manage-application-users#view-or-edit-the-details-of-an-application-user){target="_blank"}匹配。 格式可以是`user@domain.com`或DOMAIN\user。
 
-## 选择要同步的字段 {#select-fields-to-sync}
+## 要同步的Select字段 {#select-fields-to-sync}
 
 1. 在&#x200B;**[!UICONTROL Step 2: Select Fields to Sync]**&#x200B;中单击&#x200B;**[!UICONTROL Edit]**。
 
    ![](assets/image2015-3-16-9-3a51-3a28.png)
 
-1. 选择您要同步到Marketo的字段，以便预先选择它们。 单击 **[!UICONTROL Save]**。
+1. Select您希望同步到Marketo的字段，以便预先选择它们。 单击 **[!UICONTROL Save]**。
 
    ![](assets/image2016-8-25-15-3a6-3a11.png)
 
 >[!NOTE]
 >
->Marketo存储对要同步的字段的引用。 如果删除[!DNL Dynamics]中的字段，我们建议在禁用[同步](/help/marketo/product-docs/crm-sync/salesforce-sync/enable-disable-the-salesforce-sync.md)的情况下执行此操作。 然后通过编辑并保存[选择要同步的字段](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/microsoft-dynamics-sync-details/microsoft-dynamics-sync-field-sync/editing-fields-to-sync-before-deleting-them-in-dynamics.md)来刷新Marketo中的架构。
+>Marketo存储对要同步的字段的引用。 如果删除[!DNL Dynamics]中的字段，我们建议在禁用[同步](/help/marketo/product-docs/crm-sync/salesforce-sync/enable-disable-the-salesforce-sync.md)的情况下执行此操作。 然后通过编辑并保存[Select字段以同步](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/microsoft-dynamics-sync-details/microsoft-dynamics-sync-field-sync/editing-fields-to-sync-before-deleting-them-in-dynamics.md)来刷新Marketo中的架构。
 
 ## 同步自定义筛选器的字段 {#sync-fields-for-a-custom-filter}
 

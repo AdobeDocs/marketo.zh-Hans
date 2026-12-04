@@ -10,11 +10,11 @@ product_v2:
 feature_v2:
   - id: 412786a7-b8da-5b9d-8c3f-2539a3faad9f
     internal-label: Sales Insight Actions
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '92'
+source-wordcount: '89'
 ht-degree: 13%
 ---
 # 为什么我的任何联系人都没有推送到[!DNL Sales Insight Actions]？ {#why-arent-any-of-my-contacts-getting-pushed-to-sales-insight-actions}
 
-如果未推送联系人，则您可能有无效的[!DNL Salesforce]连接。 转到[[!DNL Salesforce] 设置](https://toutapp.com/login)并断开连接，然后重新连接。 请在20分钟左右将其完全重置。 如果之后仍然为零，请[将案例](https://nation.marketo.com/t5/Support/ct-p/Support#)提交给Marketo支持部门。
+如果未推送联系人，则您可能有无效的[!DNL Salesforce]连接。 转到[[!DNL Salesforce] 设置](https://toutapp.com/login)并断开连接，然后重新连接。 请在20分钟左右将其完全重置。 如果之后仍然为零，请[将案例](https://experienceleague.adobe.com/support/v2/#)提交给Marketo支持部门。

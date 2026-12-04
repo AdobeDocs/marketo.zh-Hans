@@ -21,13 +21,11 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 306
-ht-degree: 3%
-
+source-wordcount: '303'
+ht-degree: 1%
 ---
-
 # Marketo 沙盒 {#marketo-sandbox}
 
 Marketo Engage沙盒是在生产环境中实施之前用于测试目的的附加实例。
@@ -51,7 +49,7 @@ Marketo Engage沙盒是在生产环境中实施之前用于测试目的的附加
 
 ## 实例复制 {#instance-copy}
 
-您可以提交支持案例，请求一次性实例副本以填充沙盒。 但是，实例副本不会带来&#x200B;_所有_。 有关详细信息，请联系[Marketo支持](https://nation.marketo.com/t5/Support/ct-p/Support)。
+您可以提交支持案例，请求一次性实例副本以填充沙盒。 但是，实例副本不会带来&#x200B;_所有_。 有关详细信息，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/)。
 
 >[!NOTE]
 >

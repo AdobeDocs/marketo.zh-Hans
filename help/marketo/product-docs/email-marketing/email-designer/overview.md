@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '670'
+source-wordcount: '667'
 ht-degree: 34%
 ---
 # 电子邮件设计器概述 {#overview}
@@ -47,7 +47,7 @@ Email Designer为旧版电子邮件编辑器提供了一个现代化的替代方
 
 +++了解如何访问电子邮件设计器。
 
-要访问Email Designer，必须将您的Marketo Engage订阅迁移到[Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/zh-hans/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)。 如果尚未迁移您的帐户，请联系Adobe客户团队（客户经理）或[Marketo支持](https://nation.marketo.com/t5/support/ct-p/Support)。
+要访问Email Designer，必须将您的Marketo Engage订阅迁移到[Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/zh-hans/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)。 如果尚未迁移您的帐户，请联系Adobe客户团队（客户经理）或[Marketo支持](https://experienceleague.adobe.com/support/v2/)。
 
 ### 添加用户 {#add-users}
 

@@ -11,11 +11,11 @@ product_v2:
 feature_v2:
   - id: ab9cc269-26ac-5c58-b645-e0736aefe9f3
     internal-label: Marketo Sales Connect
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '91'
+source-wordcount: '88'
 ht-degree: 12%
 ---
 # 为什么我的任何联系人都没有推送到[!DNL Sales Connect]？ {#why-arent-any-of-my-contacts-getting-pushed-to-sales-connect}
 
-如果未推送联系人，则您可能有无效的[!DNL Salesforce]连接。 转到[[!DNL Salesforce] 设置](https://toutapp.com/login)并断开连接，然后重新连接。 请在20分钟左右将其完全重置。 如果之后仍然为零，请[提交案例](https://nation.marketo.com/t5/Support/ct-p/Support#)给支持团队。
+如果未推送联系人，则您可能有无效的[!DNL Salesforce]连接。 转到[[!DNL Salesforce] 设置](https://toutapp.com/login)并断开连接，然后重新连接。 请在20分钟左右将其完全重置。 如果之后仍然为零，请[提交案例](https://experienceleague.adobe.com/support/v2/#)给支持团队。

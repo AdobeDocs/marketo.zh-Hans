@@ -29,9 +29,9 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '1769'
+source-wordcount: '1766'
 ht-degree: 4%
 ---
 # 电子邮件模板 {#email-templates}
@@ -44,7 +44,7 @@ ht-degree: 4%
 
 >[!PREREQUISITES]
 >
->要访问新的电子邮件设计器，必须将您的Marketo Engage订阅迁移到[Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/zh-hans/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)。 如果您的订阅尚未完成迁移，且希望加快进度，请联系 Adobe 客户团队（您的客户经理）或 [Marketo 支持团队](https://nation.marketo.com/t5/support/ct-p/Support)。
+>要访问新的电子邮件设计器，必须将您的Marketo Engage订阅迁移到[Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/zh-hans/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)。 如果您的订阅尚未完成迁移，且希望加快进度，请联系 Adobe 客户团队（您的客户经理）或 [Marketo 支持团队](https://experienceleague.adobe.com/support/v2/)。
 
 >[!NOTE]
 >
@@ -130,7 +130,7 @@ ht-degree: 4%
 
 1. 默认情况下，“示例模板”选项卡处于打开状态。
 
-1. 选择要使用的模板。
+1. Select要使用的模板。
 
    ![](assets/sample-templates-1.png)
 
@@ -160,7 +160,7 @@ ht-degree: 4%
 
    >[!TIP]
    >
-   >选择n:n列组件以定义您选择的列数（3到10之间）。 您还可以通过移动列下方的箭头来定义每列的宽度。
+   >Select n:n列组件以定义您选择的列数（3到10之间）。 您还可以通过移动列下方的箭头来定义每列的宽度。
 
    ![](assets/add-structure-and-content-1.png)
 
@@ -192,7 +192,7 @@ ht-degree: 4%
 
    >[!NOTE]
    >
-   >要替换现有图像，请选择该图像，然后在右侧的“设置”选项卡中单击&#x200B;**选择资产**。
+   >要替换现有图像，请选择该图像，然后在右侧的“设置”选项卡中单击&#x200B;**Select资产**。
 
 ### 图层、设置和样式 {#layers-settings-styles}
 
@@ -202,15 +202,15 @@ ht-degree: 4%
 
 下面的示例概述了在由列组成的结构组件内调整填充和垂直对齐的步骤。
 
-1. 直接在画布中选择结构组件中的列，或使用左侧显示的&#x200B;_导航树_。
+1. 直接在画布中Select结构组件中的列，或使用左侧显示的&#x200B;_导航树_。
 
-1. 从列工具栏中，单击&#x200B;_[!UICONTROL Select a column]_&#x200B;工具并选择要编辑的工具。
+1. 从列工具栏中，单击&#x200B;_[!UICONTROL Select a column]_工具并选择要编辑的工具。
 
-   也可以从结构树中选择它。 该列的可编辑参数显示在右侧的&#x200B;_[!UICONTROL Settings]_&#x200B;和_[!UICONTROL Styles]_&#x200B;选项卡中。
+   也可以从结构树中选择它。 该列的可编辑参数显示在右侧的&#x200B;_[!UICONTROL Settings]_和_[!UICONTROL Styles]_&#x200B;选项卡中。
 
    ![](assets/layers-settings-styles-2.png)
 
-1. 要编辑列属性，请单击右侧的&#x200B;_[!UICONTROL Styles]_&#x200B;选项卡，然后根据需要进行更改：
+1. 要编辑列属性，请单击右侧的&#x200B;_[!UICONTROL Styles]_选项卡，然后根据需要进行更改：
 
    * 对于&#x200B;**[!UICONTROL Background]**，根据需要更改背景颜色。
 
@@ -219,7 +219,7 @@ ht-degree: 4%
    * 对于&#x200B;**[!UICONTROL Alignment]**，选择&#x200B;_Top_、_Middle_&#x200B;或&#x200B;_Bottom_&#x200B;图标。
    * 对于&#x200B;**[!UICONTROL Padding]**，定义所有边的填充。
 
-     如果要调整填充，请选择&#x200B;**[!UICONTROL Different padding for each side]**。 单击&#x200B;_锁定_&#x200B;图标中断同步。
+     如果要调整内边距，请使用Select **[!UICONTROL Different padding for each side]**。 单击&#x200B;_锁定_&#x200B;图标中断同步。
 
    * 展开&#x200B;**[!UICONTROL Advanced]**&#x200B;部分以定义列的内联样式。
 
@@ -233,7 +233,7 @@ ht-degree: 4%
 
 令牌在新编辑器中的工作方式与在旧编辑器中的工作方式相同，但图标的外观不同。 以下示例概述了如何使用回退文本添加名字令牌。
 
-1. 选择文本组件。 将光标放在您希望令牌出现的位置，然后单击&#x200B;**添加个性化**&#x200B;图标。
+1. Select文本组件。 将光标放在您希望令牌出现的位置，然后单击&#x200B;**添加个性化**&#x200B;图标。
 
    ![](assets/personalize-content-1.png)
 
@@ -299,7 +299,7 @@ ht-degree: 4%
 
   * 单击实时视图（眼睛）图标可跨设备预览内容。
 
-  * 选择其中一个现成的设备或输入自定义维度以预览您的内容。
+  * Select的开箱即用设备之一，或输入自定义维度以预览您的内容。
 
 ### 更多选项 {#more-options}
 
@@ -307,7 +307,7 @@ ht-degree: 4%
 
 ![](assets/more-options-1.png)
 
-* **重置模板**：选择此项可将可视电子邮件设计器画布清除为空白并重新启动内容生成。
+* **重置模板**：Select此操作可将可视电子邮件设计器画布清除为空白并重新启动生成内容。
 
 * **更改您的设计**：返回到&#x200B;_设计您的模板_&#x200B;页面。 从此处，您可以按照[设计模板](#design-your-template)部分中概述的步骤执行任何操作。
 

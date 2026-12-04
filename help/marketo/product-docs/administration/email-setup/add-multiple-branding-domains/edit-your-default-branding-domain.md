@@ -19,10 +19,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '133'
-ht-degree: 13%
+source-wordcount: '130'
+ht-degree: 8%
 ---
 # 编辑默认品牌域名 {#edit-your-default-branding-domain}
 
@@ -30,7 +30,7 @@ ht-degree: 13%
 
 >[!PREREQUISITES]
 >
->在Marketo中添加品牌策略域之前，请确保已在DNS[&#128279;](/help/marketo/getting-started/initial-setup/configure-protocols-for-marketo.md){target="_blank"}中设置CNAME。
+>在Marketo中添加品牌策略域之前，请确保已在DNS](/help/marketo/getting-started/initial-setup/configure-protocols-for-marketo.md){target="_blank"}中[设置CNAME。
 
 1. 在“我的Marketo”中，单击&#x200B;**[!UICONTROL Admin]**。
 
@@ -56,4 +56,4 @@ ht-degree: 13%
 
 >[!NOTE]
 >
->如果需要更新或删除现有SSL，请联系[Marketo支持](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}。
+>如果需要更新或删除现有SSL，请联系[Marketo支持](https://experienceleague.adobe.com/support/v2/){target="_blank"}。
