@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 1d6f9386d159d2a4b0b363d3a783de02aa68c4b6
 workflow-type: tm+mt
-source-wordcount: '152'
-ht-degree: 19%
+source-wordcount: '166'
+ht-degree: 18%
 ---
 # 创建用于 ReST API 的自定义服务 {#create-a-custom-service-for-use-with-rest-api}
 
@@ -42,49 +42,36 @@ ht-degree: 19%
 ## 创建自定义服务 {#create-custom-service}
 
 1. 在“我的Marketo”中，单击&#x200B;**[!UICONTROL Admin]**。
+1. 单击 **[!UICONTROL LaunchPoint]**。
 
    ![](assets/create-a-custom-service-for-use-with-rest-api-1.png)
 
-1. 单击 **[!UICONTROL LaunchPoint]**。
+1. Select **[!UICONTROL New]**，然后&#x200B;**[!UICONTROL New Service]**。
 
    ![](assets/create-a-custom-service-for-use-with-rest-api-2.png)
 
-1. 选择&#x200B;**[!UICONTROL New]**，然后选择&#x200B;**[!UICONTROL New Service]**。
+1. 输入&#x200B;**[!UICONTROL Display Name]**，为该服务选择&#x200B;**[!UICONTROL Custom]**，输入&#x200B;**[!UICONTROL Description]**，然后选择之前创建的&#x200B;**[!UICONTROL API Only User]** [&#128279;](/help/marketo/product-docs/administration/users-and-roles/create-api-only-user.md)。 完成后，单击 **[!UICONTROL Create]**。
 
    ![](assets/create-a-custom-service-for-use-with-rest-api-3.png)
 
-1. 输入服务的&#x200B;**[!UICONTROL Display Name]**。 选择&#x200B;**[!UICONTROL API Only User]** [之前创建的](/help/marketo/product-docs/administration/users-and-roles/create-api-only-user.md)。
-
-   ![](assets/create-a-custom-service-for-use-with-rest-api-4.png)
-
-1. 单击 **[!UICONTROL Create]**。
-
-   ![](assets/create-a-custom-service-for-use-with-rest-api-5.png)
-
-   现已创建该服务。 检索凭据以提供访问权限。
+   现已创建该服务。 检索提供访问权限所需的凭据。
 
 ## 用于访问API的凭据 {#credentials-for-api-access}
 
 1. 在“我的Marketo”中，单击&#x200B;**[!UICONTROL Admin]**。
-
-   ![](assets/create-a-custom-service-for-use-with-rest-api-6.png)
-
 1. 单击 **[!UICONTROL LaunchPoint]**。
-
-   ![](assets/create-a-custom-service-for-use-with-rest-api-7.png)
-
 1. 单击上面创建的自定义[!UICONTROL LaunchPoint]服务的&#x200B;**[!UICONTROL View Details]**。
 
-   ![](assets/create-a-custom-service-for-use-with-rest-api-8.png)
+   ![](assets/create-a-custom-service-for-use-with-rest-api-4.png)
 
 1. 单击 **[!UICONTROL Get Token]**。
 
-   ![](assets/create-a-custom-service-for-use-with-rest-api-9.png)
+   ![](assets/create-a-custom-service-for-use-with-rest-api-5.png)
 
-1. 将&#x200B;**[!UICONTROL Client Id]**、**[!UICONTROL Client Secret]**、**[!UICONTROL Authorized User]**&#x200B;和&#x200B;**[!UICONTROL Token]**&#x200B;提供给负责建立连接的人员。
+1. 复制并保存&#x200B;**[!UICONTROL Client Id]**、**[!UICONTROL Client Secret]**、**[!UICONTROL Authorized User]**&#x200B;和&#x200B;**[!UICONTROL Token]**，并将它们提供给负责建立连接的人员。
 
-   ![](assets/create-a-custom-service-for-use-with-rest-api-10.png)
+   ![](assets/create-a-custom-service-for-use-with-rest-api-6.png)
 
 >[!CAUTION]
 >
->不要共享此信息，因为它提供了对数据的访问。
+>请勿与任何人共享此信息，因为它提供了对数据的访问权限。
