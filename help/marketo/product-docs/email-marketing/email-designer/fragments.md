@@ -62,7 +62,7 @@ ht-degree: 1%
 
 ![访问片段](assets/access-and-manage-fragments-1.png){width="600" zoomable="yes"}
 
-默认情况下，该表按&#x200B;_[!UICONTROL Modified]_&#x200B;列排序。 单击其他列标题以更改表的排序依据。 再次单击同一标题可在升序和降序之间切换。
+默认情况下，该表按&#x200B;_[!UICONTROL Modified]_列排序。 单击其他列标题以更改表的排序依据。 再次单击同一标题可在升序和降序之间切换。
 
 ### 查找和筛选
 
@@ -74,7 +74,7 @@ ht-degree: 1%
 
 通过单击右上角的&#x200B;_自定义表_&#x200B;图标（![自定义表图标](assets/icon-column-settings.svg)）自定义要在表中显示的列。
 
-选择所需的列，然后单击&#x200B;**[!UICONTROL Apply]**。
+Select所需的列，然后单击&#x200B;**[!UICONTROL Apply]**。
 
 ![自定义表模式](assets/access-and-manage-fragments-3.png){width="400" zoomable="yes"}
 
@@ -198,7 +198,7 @@ ht-degree: 1%
 您可以使用以下任一方法删除片段：
 
 * 从右侧的片段详细信息中，单击&#x200B;**[!UICONTROL Delete]**。
-* 从&#x200B;_[!UICONTROL Fragments]_&#x200B;列表页面，单击片段旁边的省略号并选择&#x200B;**[!UICONTROL Delete]**。
+* 从&#x200B;_[!UICONTROL Fragments]_列表页面，单击片段旁边的省略号并选择&#x200B;**[!UICONTROL Delete]**。
 
 此操作将打开确认对话框。 您可以通过单击&#x200B;**[!UICONTROL Cancel]**&#x200B;或单击&#x200B;**[!UICONTROL Delete]**&#x200B;确认删除来中止该进程。
 
@@ -216,7 +216,7 @@ ht-degree: 1%
 
 >[!TAB 草稿]
 
-1. 从&#x200B;_[!UICONTROL Fragments]_&#x200B;列表页面中，单击片段名称以将其打开。
+1. 从&#x200B;_[!UICONTROL Fragments]_列表页面中，单击片段名称以将其打开。
 
    随后将显示可视内容的预览，其中片段详细信息位于右侧。
 
@@ -232,7 +232,7 @@ ht-degree: 1%
 
 >[!TAB 已发布]
 
-1. 从&#x200B;_[!UICONTROL Fragments]_&#x200B;列表页面中，单击片段名称以将其打开。
+1. 从&#x200B;_[!UICONTROL Fragments]_列表页面中，单击片段名称以将其打开。
 
    随后将显示可视内容的预览，其中片段详细信息位于右侧。
 
@@ -256,7 +256,7 @@ ht-degree: 1%
 
 >[!TAB 已发布草稿]
 
-有两种方法可以打开草稿版本以便从&#x200B;_[!UICONTROL Fragments]_&#x200B;列表页面进行编辑：
+有两种方法可以打开草稿版本以便从&#x200B;_[!UICONTROL Fragments]_列表页面进行编辑：
 
 * 单击&#x200B;_更多_&#x200B;图标(**...**) 在片段名称旁边并选择&#x200B;**[!UICONTROL Open draft version]**。
 
@@ -284,7 +284,7 @@ ht-degree: 1%
 
 您可以使用以下任一方法复制片段：
 
-* 从&#x200B;_[!UICONTROL Fragments]_&#x200B;列表页面，单击_&#x200B;更多&#x200B;_图标(**...**) 在片段名称旁边并选择&#x200B;**[!UICONTROL Duplicate]**。
+* 从&#x200B;_[!UICONTROL Fragments]_列表页面，单击_&#x200B;更多&#x200B;_图标(**...**) 在片段名称旁边并选择&#x200B;**[!UICONTROL Duplicate]**。
 * 在片段详细信息页面的右上方，单击&#x200B;**[!UICONTROL ... More]**&#x200B;并选择&#x200B;**[!UICONTROL Duplicate]**。
 
 ![复制片段](assets/fragment-details-duplicate.png){width="600" zoomable="yes"}
@@ -301,9 +301,9 @@ ht-degree: 1%
 
 1. 要将内容另存为片段，请单击&#x200B;**[!UICONTROL More]**&#x200B;并选择&#x200B;**[!UICONTROL Save as Fragment]**。
 
-1. 选择要包含在片段中的不同元素。
+1. Select要包含在片段中的各种元素。
 
-   按住Shift或Control按钮选择多个结构。
+   按住Shift或Control按钮，Select多个结构。
 
    只能选取彼此相邻的结构。
 
@@ -327,7 +327,7 @@ ht-degree: 1%
 >
 >如果希望片段占据电子邮件中的整个水平布局，请添加[!UICONTROL 1:1 column]结构，然后将片段拖放到其中。
 
-保存电子邮件/电子邮件模板后，在选择&#x200B;_[!UICONTROL Used By]_&#x200B;选项卡时，该模板会显示在片段详细信息页面中。 添加的片段在电子邮件或模板中不可编辑 — 发布的源片段定义内容。
+保存电子邮件/电子邮件模板后，在选择&#x200B;_[!UICONTROL Used By]_选项卡时，该模板会显示在片段详细信息页面中。 添加的片段在电子邮件或模板中不可编辑 — 发布的源片段定义内容。
 
 ## 电子邮件和模板创作期间的片段操作 {#fragment-actions-during-email-and-template-authoring}
 
