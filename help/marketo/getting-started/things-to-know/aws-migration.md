@@ -1,5 +1,5 @@
 ---
-description: AWS迁移 — Marketo Engage文档 — 产品文档
+description: 了解AWS迁移如何影响您的Marketo Engage订阅，包括计划、预期的服务影响以及建议的准备步骤。
 title: AWS迁移
 feature: Getting Started
 exl-id: a4bb6c23-ec63-43ec-9fbe-b1cb3928f233
@@ -9,10 +9,10 @@ product_v2:
 feature_v2:
   - id: 7bfc0dc0-0151-5cd6-9a7c-88bf3d0d493c
     internal-label: Getting Started
-source-git-commit: 91384ddefe8af5313a9959c8f660bc34d40bff63
+source-git-commit: 3d6924894c5de2b13e55051eb7cb8a7544304e8a
 workflow-type: tm+mt
-source-wordcount: '1284'
-ht-degree: 4%
+source-wordcount: '1459'
+ht-degree: 5%
 ---
 # AWS迁移 {#aws-migration}
 
@@ -30,11 +30,11 @@ ht-degree: 4%
 
 * **暂时禁用向Marketo Engage发送数据或从中接收数据的任何集成**。
 
-* **避免运行**&#x200B;数据导入或导出或任何主要的潜在客户/人员生成营销活动。
+* **避免运行**&#x200B;数据导入或导出，或任何主要的潜在客户/人员生成营销活动。
 
 * **查看和更新IP允许列表**&#x200B;的登录、API访问、电子邮件发送、Web跟踪和集成（如CRM同步和Webhook）。
 
-* **添加新IP地址**&#x200B;并保留您当前的IP不变。 通过下面[&#128279;](#ip-addresses)的表查看要添加的IP地址。
+* **添加新IP地址**&#x200B;并保留您当前的IP不变。 有关要添加的IP地址，请参阅下面[&#128279;](#ip-addresses)的表。
 
 ## 预期的服务影响 {#impacts}
 
@@ -55,11 +55,13 @@ ht-degree: 4%
 
 ## 计划 {#schedule}
 
-新的日期和数据中心/面板信息会定期添加或更改，因此请监视此计划的更新。 没有选择退出或请求将您的迁移移至其他日期的选项。
+新日期和数据中心/面板信息会定期添加或更改，因此请监视此计划以获取更新。 没有选择退出或请求将您的迁移移至其他日期的选项。
 
-如果由于某个原因迁移不成功，您将收到通知，我们将重新安排迁移。
+如果由于某种原因迁移不成功，您将收到通知，并且Adobe将重新安排迁移。
 
-+++7月计划
++++2026年时间表
+
+### 2026 年 7 月 {#july-26}
 
 <table>
  <tbody>
@@ -132,12 +134,10 @@ ht-degree: 4%
    <td>下午3点（太平洋夏令时间）</td>
    <td>已完成</td>
   </tr>
-  </body>
+  </tbody>
 </table>
 
-+++
-
-+++8月计划
+### 2026 年 8 月 {#aug-26}
 
 <table>
  <tbody>
@@ -186,12 +186,10 @@ ht-degree: 4%
    <td><i>已延迟（日期待定）</i><br>
    已完成</td>
   </tr>
-  </body>
+  </tbody>
 </table>
 
-+++
-
-+++9月计划
+### 2026 年 9 月 {#sep-26}
 
 <table>
  <tbody>
@@ -249,12 +247,10 @@ ht-degree: 4%
    <td><i>下午6点（太平洋夏令时间）</i></td>
    <td><i>已延迟（日期待定）</i></td>
   </tr>
-  </body>
+  </tbody>
 </table>
 
-+++
-
-+++ 10月计划
+### 2026 年 10 月 {#oct-26}
 
 <table>
  <tbody>
@@ -309,10 +305,10 @@ ht-degree: 4%
    <td>已完成<br>
    已完成</td>
   </tr>
-  </body>
+  </tbody>
 </table>
 
-+++
+### 2026 年 11 月 {#nov-26}
 
 <table>
  <tbody>
@@ -343,12 +339,70 @@ ht-degree: 4%
    <td>已完成<br>
    已完成</td>
   </tr>
-  </body>
+  </tbody>
+</table>
+
++++
+
+<table>
+ <tbody>
+  <tr>
+   <th style="width:25%">日期</th>
+   <th style="width:25%">数据中心/面板</th>
+   <th style="width:25%">时间</th>
+   <th style="width:25%">状态</th>
+  </tr>
+  <tr>
+   <td>2027年1月14日</td>
+   <td>SJ01<br>
+   ABQ</td>
+   <td>下午4点（太平洋标准时间）<br>
+   下午5点（太平洋标准时间）</td>
+   <td>按计划进行<br>
+   按计划</td>
+  </tr>
+  <tr>
+   <td>2027年1月20日</td>
+   <td>AB04<br>
+   SJ19</td>
+   <td>下午4点（太平洋标准时间）<br>
+   下午5点（太平洋标准时间）</td>
+   <td>按计划进行<br>
+   按计划</td>
+  </tr>
+  <tr>
+   <td>2027年1月22日</td>
+   <td>SJ27<br>
+   AB21</td>
+   <td>下午4点（太平洋标准时间）<br>
+   下午5点（太平洋标准时间）</td>
+   <td>按计划进行<br>
+   按计划</td>
+  </tr>
+  <tr>
+   <td>2027年1月27日</td>
+   <td>SJ03<br>
+   AB12</td>
+   <td>下午4点（太平洋标准时间）<br>
+   下午5点（太平洋标准时间）</td>
+   <td>按计划进行<br>
+   按计划</td>
+  </tr>
+  <tr>
+   <td>2027年1月29日</td>
+   <td>SJ39<br>
+   SJ29</td>
+   <td>下午4点（太平洋标准时间）<br>
+   下午5点（太平洋标准时间）</td>
+   <td>按计划进行<br>
+   按计划</td>
+  </tr>
+  </tbody>
 </table>
 
 ## 要添加的IP地址 {#ip-addresses}
 
-如果您的组织使用IP允许列表、防火墙、访问控制列表、安全组，或者使用配置为接受来自Marketo Engage的连接的任何其他服务器或第三方服务，请与您的IT部门合作，添加特定于您数据中心的IP地址，如下表所示。
+如果您的组织使用IP允许列表、防火墙、访问控制列表、安全组，或者使用配置为接受来自Marketo Engage的连接的任何其他服务器或第三方服务，请与您的IT部门合作，为您的数据中心添加下表列出的IP地址。
 
 <table>
 <tbody>
@@ -374,7 +428,7 @@ ht-degree: 4%
 35.165.244.220<br>
 44.235.171.179</td>
 </tr>
-</body>
+</tbody>
 </table>
 
 ## 更新和支持 {#support}
@@ -388,15 +442,19 @@ ht-degree: 4%
 ## 常见问题解答 {#faq}
 
 **数据存储在何处？**
+
 所有Marketo用户数据都存储在Amazon Web Services (AWS)上。 Marketo已将其基础架构从自有物理数据中心迁移到AWS的企业级云平台。
 
-**个人数据具体存储在哪里？**
+**个人数据具体存储在何处？**
+
 个人数据存储在AWS完全托管的关系数据库服务Amazon Aurora中。 Aurora在AWS地区的三个独立可用区中以六种方式复制数据，以保护个人数据免受硬件故障、存储降级和本地化基础架构事件的影响。
 
 **谁拥有存储环境？**
+
 该存储基础架构由Amazon Web Services (AWS)拥有和运营。 Adobe (Marketo)作为AWS的客户运行，采用共同责任模式：AWS负责基础基础架构的安全性和可用性，而Adobe负责其中运行的数据和应用程序的安全性。
 
 **有关生产、备份/灾难恢复位置和存储技术的完整详细信息是什么？**
+
 Marketo使用Amazon Aurora（完全由AWS管理的云原生关系数据库引擎）作为其主要数据库技术。 Aurora将计算和存储分离，以六种方式在生产区域中的三个可用区之间自动复制数据，并且需要四个拷贝的法定数量来确认任何写入操作。
 
 Aurora还实时执行到Amazon S3的连续、自动备份，从而能够在配置的保留时间范围内随时进行时间点恢复(PITR)。
@@ -404,9 +462,11 @@ Aurora还实时执行到Amazon S3的连续、自动备份，从而能够在配�
 目前，Marketo的Aurora部署在单个AWS区域内运行，无需跨区域复制。 生产数据保留在指定的区域基础架构中，灾难恢复通过Aurora的多可用区存储冗余和连续备份提供，而不是通过地理故障切换到辅助区域。 随着Marketo的AWS基础设施的成熟，可以进一步评估此情况。
 
 **在停机期间如何处理取消订阅？**
+
 系统仍会收到标准和列表取消订阅（来自电子邮件客户端），并且将在迁移后不久处理它们。
 
 **暂停营销活动是否有其他方法？**
+
 可以。 如果要防止用户前进，但不希望丢失传入数据，请考虑以下选项：
 
 * 添加选择步骤：不要禁用您的营销活动，而要将其保留为活动状态，但在流程的最顶部添加一个[等待流程步骤](https://experienceleague.adobe.com/zh-hans/docs/marketo/using/product-docs/core-marketo-concepts/smart-campaigns/flow-actions/wait/wait-overview){target="_blank"}或一个立即的“不执行任何操作”步骤。 设置一个[选择规则](https://experienceleague.adobe.com/zh-hans/docs/marketo/using/product-docs/core-marketo-concepts/smart-campaigns/flow-actions/use-add-choice-in-a-flow-step){target="_blank"}，将您的人员引导至此暂停状态，然后在您准备就绪时更新选择规则。
