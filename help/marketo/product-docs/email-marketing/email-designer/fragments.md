@@ -74,7 +74,7 @@ ht-degree: 1%
 
 通过单击右上角的&#x200B;_自定义表_&#x200B;图标（![自定义表图标](assets/icon-column-settings.svg)）自定义要在表中显示的列。
 
-选择所需的列，然后单击&#x200B;**[!UICONTROL Apply]**。
+Select所需的列，然后单击&#x200B;**[!UICONTROL Apply]**。
 
 ![自定义表模式](assets/access-and-manage-fragments-3.png){width="400" zoomable="yes"}
 
@@ -301,9 +301,9 @@ ht-degree: 1%
 
 1. 要将内容另存为片段，请单击&#x200B;**[!UICONTROL More]**&#x200B;并选择&#x200B;**[!UICONTROL Save as Fragment]**。
 
-1. 选择要包含在片段中的不同元素。
+1. Select要包含在片段中的各种元素。
 
-   按住Shift或Control按钮选择多个结构。
+   按住Shift或Control按钮，Select多个结构。
 
    只能选取彼此相邻的结构。
 
