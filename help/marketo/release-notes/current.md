@@ -26,7 +26,7 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6f823ac98e7a64b7fcdd718184b98c2399353037
+source-git-commit: fc991156654611de1bb40218eed4576fe29edd85
 workflow-type: tm+mt
 source-wordcount: '604'
 ht-degree: 9%
@@ -49,7 +49,7 @@ Adobe Dynamic Chat 的专用发行说明[可在此处查看](/help/marketo/relea
    <th style="width:25%">文档</th>
   </tr>
   <tr>
-   <td><strong>个人级别的电子邮件跟踪</strong>：个人级别的电子邮件跟踪覆盖允许您控制个人的电子邮件打开和点击跟踪；支持同意和隐私要求。</td>
+   <td><strong>个人级别的电子邮件跟踪</strong>：个人级别的电子邮件跟踪覆盖允许您控制个人电子邮件的打开和点击跟踪，支持同意和隐私要求。</td>
    <td>已发布</td>
    <td><a href="/help/marketo/product-docs/administration/email-setup/email-tracking-at-person-level.md" target="_blank">人员级别的电子邮件跟踪</a></td>
   </tr>
