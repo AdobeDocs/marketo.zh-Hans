@@ -16,14 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: fc991156654611de1bb40218eed4576fe29edd85
 workflow-type: tm+mt
-source-wordcount: '174'
-ht-degree: 9%
+source-wordcount: '225'
+ht-degree: 7%
 ---
 # 使用静态列表创建区段 {#create-a-segment-using-a-static-list}
 
 在已知Web访客访问您的网站时，根据他们是否在Marketo [静态列表](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/understanding-static-lists.md)中划分访客。
+
+>[!IMPORTANT]
+>
+>静态列表成员资格同步是共享资源。 尽管同步计划每10分钟运行一次，但成员资格更改最多可能需要12小时才能在RTP中显示。 因此，在Marketo中的静态列表中添加人员或从中删除人员可能不会立即显示在RTP中。
 
 1. 前往 **[!UICONTROL Segments]**。
 
